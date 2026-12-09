@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-10-13';
+const COMPANIES_VERIFIED_AT = '2026-12-09';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -34,16 +34,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"Real-time speech recognition. Streaming protocols, audio pipelines, AI eval.",
     jobs:[
-      { title:"Executive Assistant, Marketing", url:"https://jobs.ashbyhq.com/deepgram/b74b4d59-5b3e-46ac-9928-a5c8f6b7d321", level:"entry", added:"2026-09-08", posted:"2026-08-18", pay:{"min":127000,"max":160000,"interval":"year"}, paySource:"posted", summary:"COMPANY OVERVIEW Deepgram is the leading platform underpinning the emerging trillion-dollar Voice AI economy, providing real-time APIs for speech-to-text (STT), text-to-speech (TTS), and…" }
-    ] },
-  { id:"wealthfront", name:"Wealthfront", vertical:"fintech",
-    sub:"Robo-advisor + cash mgmt (NASDAQ: WLTH)",
-    stage:"Public", raised:"$205M", lead:"Greylock",
-    badges:["Greylock","Index"],
-    totalRoles:1,
-    notes:"Public co since Dec 2025. Robo-advisor + banking at $88B+ AUM. Algorithms + compliance + UX.",
-    jobs:[
-      { title:"Mortgage Operations - Loan Processor", url:"https://jobs.lever.co/wealthfront/7b2730f5-dd6e-4458-b42f-c8d8937c0e25", level:"entry", added:"2026-09-08", posted:"2025-07-30", pay:{"min":19,"max":28,"interval":"hour"}, paySource:"estimate", summary:"About Wealthfront Mortgage Operations (MOps) Wealthfront MOps is built around efficiency, critical problem-solving, and modernizing the lending experience." }
+      { title:"People AI Operations Specialist", url:"https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4", level:"entry", added:"2026-12-09", posted:"2026-11-18", pay:{"min":123000,"max":150000,"interval":"year"}, paySource:"posted", years:1, summary:"We are building the next generation of People Operations at Deepgram. We're looking for a technically strong, AI-native builder to partner directly with our Director of People Operations to…" }
     ] },
   { id:"lightspeedsystems", name:"Lightspeed Systems", vertical:"education",
     sub:"Lightspeed Systems",
@@ -58,10 +49,11 @@ const COMPANIES = [
     sub:"Sana Benefits",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:1,
+    totalRoles:2,
     notes:"HR, payroll or employer-of-record platform \u2014 onboarding and payroll data entry.",
     jobs:[
-      { title:"Claims Processor", url:"https://jobs.lever.co/sanabenefits/4ed6f9b2-a118-4413-a8e1-b9b202838730", level:"entry", added:"2026-09-08", posted:"2026-08-21", pay:{"min":43000,"max":59000,"interval":"year"}, paySource:"posted", summary:"Sana’s vision is to make healthcare easy. All of us can agree healthcare is simply too hard in the US. And our members feel that pain day in and day out." }
+      { title:"Contract Claims Processor (Month to Month)", url:"https://jobs.lever.co/sanabenefits/f3061f2d-9e60-4d1a-a02d-184596cca57e", level:"entry", added:"2026-12-09", posted:"2026-10-27", pay:{"min":43000,"max":59000,"interval":"year"}, paySource:"posted", summary:"Sana’s vision is to make healthcare easy. All of us can agree healthcare is simply too hard in the US. And our members feel that pain day in and day out." },
+      { title:"Contract Network Operations Associate", url:"https://jobs.lever.co/sanabenefits/5006d28a-31ed-4ca7-bbb5-8c67c7e5b509", level:"entry", added:"2026-12-09", posted:"2026-10-27", pay:{"min":20,"max":25,"interval":"hour"}, paySource:"posted", summary:"Sana’s vision is to make healthcare easy. All of us can agree healthcare is simply too hard in the US. And our members feel that pain day in and day out." }
     ] },
   { id:"alcumusgroup", name:"Alcumus Group", vertical:"climate",
     sub:"Alcumus Group",
@@ -99,24 +91,6 @@ const COMPANIES = [
     jobs:[
       { title:"Customer Support Specialist (CST/MST/PST)", url:"https://job-boards.greenhouse.io/bloomerang/jobs/4640022005", level:"entry", added:"2026-09-24", posted:"2026-09-23", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", summary:"As a Customer Support Specialist, you will provide excellent customer service and day-to-day support for all of Bloomerang’s customers by answering their Bloomerang questions via email…" }
     ] },
-  { id:"medrio", name:"Medrio", vertical:"health",
-    sub:"Medrio",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Payer, CRO or health-data company \u2014 claims, trial and patient-record administration.",
-    jobs:[
-      { title:"Technical Customer Support Representative", url:"https://job-boards.greenhouse.io/medrio/jobs/8854042002", level:"entry", added:"2026-09-29", posted:"2026-09-28", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", years:0, summary:"At Medrio, our purpose is to save 1,000,000 lives by providing clinical researchers with the software tools necessary to chase the next breakthrough in public health." }
-    ] },
-  { id:"openloophealth", name:"OpenLoop Health", vertical:"health",
-    sub:"OpenLoop Health",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Behavioral and telehealth provider \u2014 intake, scheduling and claims work.",
-    jobs:[
-      { title:"Provider Support Specialist", url:"https://jobs.ashbyhq.com/openloophealth/dc044261-6879-4db0-b8ce-85697382bef0", level:"entry", added:"2026-09-29", posted:"2026-09-28", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", years:0, summary:"OpenLoop is seeking a Provider Support Specialist to join our Medical Operations team. In this role, you will answer incoming questions from our contracted provider network and make sure…" }
-    ] },
   { id:"enginegroup", name:"Engine Group", vertical:"adtech",
     sub:"Engine Group",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
@@ -125,15 +99,6 @@ const COMPANIES = [
     notes:"Agency or digital-services firm \u2014 trafficking, reporting and account coordination.",
     jobs:[
       { title:"Executive Assistant", url:"https://job-boards.greenhouse.io/engine/jobs/8007106003", level:"entry", added:"2026-09-30", posted:"2026-09-29", pay:{"min":88400,"max":122300,"interval":"year"}, paySource:"posted", summary:"We are expanding our Senior Leadership Team and looking for a proactive, highly adaptable Executive Assistant to join our team." }
-    ] },
-  { id:"sitecore", name:"Sitecore", vertical:"saas",
-    sub:"Sitecore",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Commerce, CMS or hosting platform \u2014 account, catalogue and support operations.",
-    jobs:[
-      { title:"Executive Assistant", url:"https://jobs.ashbyhq.com/sitecore/030a64b5-1f89-4ecf-9853-e7cd1693e91a", level:"entry", added:"2026-09-30", posted:"2026-09-29", pay:{"min":22,"max":34,"interval":"hour"}, paySource:"estimate", summary:"This is not a calendar-and-travel-only role. You’ll be the operational backbone for the founders - anticipating needs, creating systems, removing friction, and making sure nothing slips…" }
     ] },
   { id:"connectwise", name:"ConnectWise", vertical:"accounting",
     sub:"ConnectWise",
@@ -151,7 +116,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC office. Marketplace at scale.",
     jobs:[
-      { title:"Support Specialist, Contract", url:"https://jobs.ashbyhq.com/handshake/f79143ce-152a-49ac-a7f2-c99ad903cea2", level:"entry", added:"2026-10-02", posted:"2026-10-01", pay:{"min":25,"max":25,"interval":"hour"}, paySource:"posted", summary:"Handshake is looking to bring on a Support Specialist, Contractor to provide support to our employer, student, and career services users." }
+      { title:"Support Specialist, Contract", url:"https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b", level:"entry", added:"2026-12-09", posted:"2026-12-03", pay:{"min":25,"max":25,"interval":"hour"}, paySource:"posted", summary:"Handshake is looking to bring on a Support Specialist, Contractor to provide support to our employer, student, and career services users." }
     ] },
   { id:"hummingbirdregtech", name:"Hummingbird RegTech", vertical:"fintech",
     sub:"Hummingbird RegTech",
@@ -161,42 +126,6 @@ const COMPANIES = [
     notes:"Fintech and verification operations \u2014 document review and KYC queues.",
     jobs:[
       { title:"Support Specialist", url:"https://job-boards.greenhouse.io/hummingbirdregtech/jobs/6214398004", level:"entry", added:"2026-10-02", posted:"2026-10-01", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", summary:"Hummingbird is a remote-first, fully distributed team united by the shared mission of helping fight financial crime." }
-    ] },
-  { id:"accessgroup", name:"Access Group", vertical:"staffing",
-    sub:"Access Group",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"HR, payroll or employer-of-record platform \u2014 onboarding and payroll data entry.",
-    jobs:[
-      { title:"Procurement and Contracting Administrative Specialist", url:"https://jobs.ashbyhq.com/access/2aae8214-f75c-47f0-81dd-d56ab2215698", level:"entry", added:"2026-10-06", posted:"2026-10-05", pay:{"min":18,"max":26,"interval":"hour"}, paySource:"estimate", years:0, summary:"DATA MANAGEMENT - Maintain accurate and up-to-date information across supplier accounts in Salesforce. - Update client contracting information to ensure data integrity and completeness." }
-    ] },
-  { id:"ro", name:"Ro", vertical:"health",
-    sub:"D2C telehealth + pharmacy",
-    stage:"Series E", raised:"$1B+", lead:"General Catalyst",
-    badges:["General Catalyst","Founders Fund","TPG"],
-    totalRoles:1,
-    notes:"NYC telehealth. Care plans + fulfillment + identity.",
-    jobs:[
-      { title:"Seasonal, Virtual Patient Support Specialist", url:"https://jobs.lever.co/ro/ed451f08-1070-4ed2-b059-d529190cf53a", level:"entry", added:"2026-10-06", posted:"2026-09-29", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", summary:"Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible." }
-    ] },
-  { id:"bazaarvoice", name:"Bazaarvoice", vertical:"hospitality",
-    sub:"Bazaarvoice",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Food service or restaurant technology \u2014 order, menu and vendor data.",
-    jobs:[
-      { title:"Content Moderator, Bilingual English/Spanish", url:"https://jobs.lever.co/bazaarvoice/6f6bad0a-07c4-48e2-940a-60c4f2e5e7df", level:"entry", added:"2026-10-08", posted:"2025-05-27", pay:{"min":16,"max":18,"interval":"hour"}, paySource:"posted", summary:"About Bazaarvoice At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of…" }
-    ] },
-  { id:"vanta", name:"Vanta", vertical:"security",
-    sub:"Vanta",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Compliance, security-training or executive-search firm \u2014 evidence, case and candidate records.",
-    jobs:[
-      { title:"AI Agent Operations Specialist, Support", url:"https://jobs.ashbyhq.com/vanta/f987d41a-d0e1-4260-9129-f64aee6122ae", level:"entry", added:"2026-10-08", posted:"2026-10-07", pay:{"min":129000,"max":152000,"interval":"year"}, paySource:"posted", summary:"At Vanta, our mission is to help businesses earn and prove trust. We believe that security should be monitored and verified continuously, and we empower companies to practice better…" }
     ] },
   { id:"cleargov", name:"ClearGov", vertical:"nonprofit",
     sub:"ClearGov",
@@ -224,6 +153,70 @@ const COMPANIES = [
     notes:"Food-as-medicine platform for health plans/employers. NYC office; nutrition + telehealth ops.",
     jobs:[
       { title:"Member Support Specialist, Escalations & Grievances", url:"https://jobs.lever.co/foodsmart/6ae68b02-7971-4d24-af43-ae04b2e36aa5", level:"entry", added:"2026-10-10", posted:"2026-05-01", pay:{"min":40000,"max":46000,"interval":"year"}, paySource:"posted", summary:"This role serves as the final point of contact for complex member issues, including health plan grievances, RD grievances, and advanced member account support and food benefits escalations." }
+    ] },
+  { id:"dotmatics", name:"Dotmatics", vertical:"industrial",
+    sub:"Dotmatics",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Lab informatics, marking or industrial-distribution supplier \u2014 sample, label and order records.",
+    jobs:[
+      { title:"Customer Support Associate | GraphPad", url:"https://www.dotmatics.com/jobs/apply?gh_jid=4694617005", level:"entry", added:"2026-12-09", posted:"2026-12-03", pay:{"min":25.88,"max":30,"interval":"hour"}, paySource:"posted", summary:"Our Why At Dotmatics At Dotmatics, a Siemens company, we believe science, data, and decision-making must be deeply intertwined for innovation to thrive." }
+    ] },
+  { id:"elsevier", name:"Elsevier", vertical:"media",
+    sub:"Elsevier",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Sports data, streaming or academic-publishing company \u2014 catalogue and licensing records.",
+    jobs:[
+      { title:"Clinical Content Reviewer (PRN Role) Internal Medicine, Family Medicine, Emergency Medicine, Pediatrics, OB/GYN", url:"https://job-boards.greenhouse.io/elsevier/jobs/8222282003", level:"entry", added:"2026-12-09", posted:"2026-12-08", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"In this role, you will work closely with Elsevier Health data and content teams to ensure accuracy of content." }
+    ] },
+  { id:"meridianlink", name:"MeridianLink", vertical:"security",
+    sub:"MeridianLink",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Security, government-services or banking-software operator \u2014 scheduling and case files.",
+    jobs:[
+      { title:"Client Support Specialist II", url:"https://jobs.ashbyhq.com/meridianlink/c1cffd2d-4a28-4622-b58f-33825bb0a32e", level:"mid", added:"2026-12-09", posted:"2026-11-20", pay:{"min":47130,"max":62700,"interval":"year"}, paySource:"posted", summary:"The Client Support Specialist II serves as the first line of defense in resolving customer issues and addressing inquiries for MeridianLink mortgage." }
+    ] },
+  { id:"ramp", name:"Ramp", vertical:"fintech",
+    sub:"Corporate cards + finance ops",
+    stage:"Series E", raised:"$1.3B", lead:"Founders Fund",
+    badges:["Founders Fund","Sequoia","Stripe"],
+    totalRoles:1,
+    notes:"Ledger, fraud, integrations at scale. High autonomy bar.",
+    jobs:[
+      { title:"Risk Operations Specialist, Onboarding", url:"https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6", level:"entry", added:"2026-12-09", posted:"2026-11-12", pay:{"min":110000,"max":155000,"interval":"year"}, paySource:"posted", years:1, summary:"As a member of Ramp's Risk Strategy & Operations, you will drive operational initiatives related to underwriting, customer risk management, and fraud." }
+    ] },
+  { id:"runway", name:"Runway", vertical:"ai",
+    sub:"Generative video / film AI",
+    stage:"Series D", raised:"$536M", lead:"General Atlantic",
+    badges:["General Atlantic","Founders Fund","Coatue"],
+    totalRoles:2,
+    notes:"Generative video. Heavy multimodal eval, long-running GPU jobs, customer-facing studio UX.",
+    jobs:[
+      { title:"Support Specialist, APAC Tier 1", url:"https://jobs.ashbyhq.com/runway-ml/08d42c3a-7ac6-4576-ad4a-75a0d80bf0d6", level:"entry", added:"2026-12-09", posted:"2026-09-30", pay:{"min":65000,"max":80000,"interval":"year"}, paySource:"posted", summary:"We are building AI to simulate the world through merging art and science. We believe that world models are at the frontier of progress in artificial intelligence." },
+      { title:"Support Specialist, US Tier 1", url:"https://jobs.ashbyhq.com/runway-ml/15b2fbc9-a6a4-4c87-84bb-527f6616cf7d", level:"entry", added:"2026-12-09", posted:"2026-10-30", pay:{"min":65000,"max":80000,"interval":"year"}, paySource:"posted", summary:"We are building AI to simulate the world through merging art and science. We believe that world models are at the frontier of progress in artificial intelligence." }
+    ] },
+  { id:"slate", name:"Slate", vertical:"media",
+    sub:"Content + brand tools for social-media teams",
+    stage:"Series A", raised:"$15M", lead:"Forerunner",
+    badges:["Forerunner"],
+    totalRoles:1,
+    notes:"Brand-consistent content creation for enterprise social teams (NFL, Visa, Budweiser). In-browser/mobile studio, brand asset mgmt, direct social publishing.",
+    jobs:[
+      { title:"Podcast Support Specialist", url:"https://jobs.lever.co/slate/3d68c914-13bf-4472-b137-676521cc1419", level:"entry", added:"2026-12-09", posted:"2026-10-14", pay:{"min":19,"max":22,"interval":"hour"}, paySource:"posted", summary:"At Supporting Cast, we help your favorite podcasts\u2014shows from leading publishers like NPR, SiriusXM, and NBC, as well as beloved independents\u2014build sustainable businesses through paid…" }
+    ] },
+  { id:"smartsheet", name:"Smartsheet", vertical:"saas",
+    sub:"Work management (NYSE: SMAR)",
+    stage:"Public", raised:"(NYSE: SMAR)", lead:"NYSE",
+    badges:["NYSE"],
+    totalRoles:1,
+    notes:"Bellevue HQ, NYC hires.",
+    jobs:[
+      { title:"Technical Support Specialist II (12 month FTC)", url:"https://job-boards.greenhouse.io/smartsheet/jobs/8465823", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":19.55,"max":28.75,"interval":"hour"}, paySource:"estimate", years:1, summary:"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents." }
     ] }
 ];
 
@@ -231,12 +224,14 @@ const COMPANIES = [
 const COMPANY_DOMAINS = {
   accessgroup:"accessgroup.com", alcumusgroup:"alcumusgroup.com", bazaarvoice:"bazaarvoice.com",
   bloomerang:"bloomerang.com", camber:"camber.com", cleargov:"cleargov.com",
-  connectwise:"connectwise.com", deepgram:"deepgram.com", enginegroup:"engine.com",
-  foodsmart:"foodsmart.com", greatminds:"greatminds.io", handshake:"joinhandshake.com",
-  lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com", openloophealth:"openloophealth.com",
-  osano:"osano.com", sanabenefits:"sanabenefits.com", sitecore:"sitecore.com",
-  smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com", vanta:"vanta.com",
-  wealthfront:"wealthfront.com",
+  connectwise:"connectwise.com", deepgram:"deepgram.com", dotmatics:"dotmatics.com",
+  elsevier:"elsevier.com", enginegroup:"engine.com", foodsmart:"foodsmart.com",
+  greatminds:"greatminds.io", handshake:"joinhandshake.com", lightspeedsystems:"lightspeedsystems.com",
+  medrio:"medrio.com", meridianlink:"meridianlink.com", openloophealth:"openloophealth.com",
+  osano:"osano.com", ramp:"ramp.com", runway:"runwayml.com",
+  sanabenefits:"sanabenefits.com", sitecore:"sitecore.com", slate:"slate.com",
+  smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com",
+  vanta:"vanta.com", wealthfront:"wealthfront.com",
 };
 
 window.CODY_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };

@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-10-13';
+const COMPANIES_VERIFIED_AT = '2026-12-09';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -58,22 +58,22 @@ const COMPANIES = [
     sub:"Dealpath",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:3,
+    totalRoles:1,
     notes:"Real-estate technology, brokerage or data provider \u2014 underwriting, transactions and market data.",
     jobs:[
-      { title:"Implementation Manager", url:"https://www.dealpath.com/job-post/?gh_jid=7844544", level:"associate", added:"2026-09-28", posted:"2026-07-24", summary:"Dealpath is looking for a self-motivated Implementation Manager to join our growing team! As an Implementation Manager you will play a critical role in collecting and analyzing new customer…" },
-      { title:"Senior Product Manager, Strategic Accounts", url:"https://www.dealpath.com/job-post/?gh_jid=8259758", level:"senior", added:"2026-10-07", posted:"2026-10-06", years:6, summary:"Senior Product Manager, Strategic Accounts San Francisco, CA or New York, NY Product management at Dealpath looks different than it did even a year ago." },
-      { title:"Senior Product Manager, Strategic Accounts", url:"https://www.dealpath.com/job-post/?gh_jid=8275284", level:"senior", added:"2026-10-13", posted:"2026-10-12", years:6, summary:"Senior Product Manager, Strategic Accounts San Francisco, CA or New York, NY Product management at Dealpath looks different than it did even a year ago." }
+      { title:"Senior Product Manager, Commercial Real Estate", url:"https://www.dealpath.com/job-post/?gh_jid=8443988", level:"senior", added:"2026-12-09", posted:"2026-12-03", years:6, summary:"Senior Product Manager, Commercial Real Estate San Francisco, CA or New York, NY Dealpath is where institutional real estate investors source, underwrite, and close deals." }
     ] },
   { id:"eliseai", name:"EliseAI", vertical:"proptech",
     sub:"EliseAI",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:2,
+    totalRoles:4,
     notes:"Rental, payments or e-commerce-funnel platform \u2014 application, deposit and order records.",
     jobs:[
-      { title:"Senior Product Manager | Housing", url:"https://jobs.ashbyhq.com/eliseai/6d805fdd-a66d-49c8-a061-c41e066d76e6", level:"senior", added:"2026-09-28", posted:"2026-05-25", years:4, summary:"Housing is one of the most operationally complex industries in the world. Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments…" },
-      { title:"Associate Product Manager | Housing", url:"https://jobs.ashbyhq.com/eliseai/f0c8d0af-8021-4a04-b0f9-de1baff48ee4", level:"associate", added:"2026-09-29", posted:"2026-09-28", summary:"EliseAI is rapidly expanding into new product lines serving large, sophisticated customers. As an Associate Product Manager, you will partner closely with Product and Engineering to…" }
+      { title:"Asset Management Consultant | Housing", url:"https://jobs.ashbyhq.com/EliseAI/5253b19c-aeaa-4f9a-9950-0d8f0896352f", level:"associate", added:"2026-12-09", posted:"2026-11-15", years:3, summary:"EliseAI is building the next generation of AI products and business lines for housing. Our goal is to move beyond automating individual tasks and fundamentally change how operators run…" },
+      { title:"Associate Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4", level:"associate", added:"2026-12-09", posted:"2026-09-28", summary:"EliseAI is rapidly expanding into new product lines serving large, sophisticated customers. As an Associate Product Manager, you will partner closely with Product and Engineering to…" },
+      { title:"Founding Senior Product Manager | Healthcare", url:"https://jobs.ashbyhq.com/EliseAI/20a34eb4-d3bd-4a29-90db-782bccd25ea5", level:"senior", added:"2026-12-09", posted:"2026-11-24", years:2, summary:"We’re looking for a Founding Senior Product Manager to lead zero-to-one product development within our healthcare team." },
+      { title:"Senior Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/ee6ccccf-5e68-4179-b20a-dcd800e50bc8", level:"senior", added:"2026-12-09", posted:"2026-11-09", years:4, summary:"Housing is one of the most operationally complex industries in the world. Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments…" }
     ] },
   { id:"mercury", name:"Mercury", vertical:"fintech",
     sub:"Banking for startups",
@@ -84,24 +84,6 @@ const COMPANIES = [
     jobs:[
       { title:"Senior Product Manager - Business Lending", url:"https://job-boards.greenhouse.io/mercury/jobs/6098827004", level:"senior", added:"2026-09-28", posted:"2026-08-21", pay:{"min":200700,"max":250900,"interval":"year"}, paySource:"posted", years:7, summary:"Own the vision, strategy, and roadmap for Mercury's business lending product suite Drive the end-to-end customer journey \u2014 eligibility and discovery, application, underwriting and…" }
     ] },
-  { id:"oaknorth", name:"OakNorth", vertical:"fintech",
-    sub:"OakNorth",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Fintech, banking or wealth platform \u2014 application review and account servicing.",
-    jobs:[
-      { title:"Associate, Debt Finance Support  (Real Estate)", url:"https://jobs.ashbyhq.com/oaknorth/f1d8efcf-9755-4f23-9311-cfcb4e68b874", level:"associate", added:"2026-09-28", posted:"2026-08-28", pay:{"min":100000,"max":150000,"interval":"year"}, paySource:"posted", summary:"As an Associate, you’ll work closely with senior leaders in the Debt Finance team, playing a crucial role in dealing with closing points such as liaising with internal and external…" }
-    ] },
-  { id:"plaid", name:"Plaid", vertical:"fintech",
-    sub:"Banking API + financial data",
-    stage:"Series D", raised:"$734M", lead:"Altimeter",
-    badges:["Altimeter","a16z","Index"],
-    totalRoles:1,
-    notes:"Bank-data connectivity infra. Integration breadth, reliability.",
-    jobs:[
-      { title:"Staff Product Manager, Credit", url:"https://jobs.ashbyhq.com/plaid/59875bcd-9dbc-41f1-9cb2-905940d205d6", level:"associate", added:"2026-09-28", posted:"2026-09-04", pay:{"min":207600,"max":306600,"interval":"year"}, paySource:"posted", years:5, summary:"Own and accelerate the growth and health of our CRA network - Drive credit initiatives across the broader Plaid network - Own consumer consent UX experience including conversion and…" }
-    ] },
   { id:"rxr", name:"RXR", vertical:"repe",
     sub:"RXR",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
@@ -109,7 +91,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"Real-estate investment manager, NYC owner-developer or real-estate credit shop \u2014 acquisitions, asset management and development.",
     jobs:[
-      { title:"Vice President, Assistant Portfolio Manager", url:"https://job-boards.greenhouse.io/rxr/jobs/5405777008", level:"senior", added:"2026-09-28", posted:"2026-08-26", pay:{"min":190000,"max":200000,"interval":"year"}, paySource:"posted", years:7, summary:"The Vice President, Assistant Portfolio Manager plays a critical leadership role across RXR’s existing and new real estate private equity and debt funds." }
+      { title:"Vice President, Assistant Portfolio Manager", url:"https://job-boards.greenhouse.io/rxr/jobs/5462626008", level:"senior", added:"2026-12-09", posted:"2026-12-01", pay:{"min":190000,"max":200000,"interval":"year"}, paySource:"posted", years:7, summary:"The Vice President, Assistant Portfolio Manager plays a critical leadership role across RXR’s existing and new real estate private equity and debt funds." }
     ] },
   { id:"situsamc", name:"Situs AMC", vertical:"lender",
     sub:"Situs AMC",
@@ -136,11 +118,10 @@ const COMPANIES = [
     sub:"Trepp",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:2,
+    totalRoles:1,
     notes:"Real-estate technology, brokerage or data provider \u2014 underwriting, transactions and market data.",
     jobs:[
-      { title:"Product Management Analyst", url:"https://www.trepp.com/joining-trepp?gh_jid=8187266", level:"analyst", added:"2026-09-28", posted:"2026-09-18", years:1, summary:"Trepp is a leading provider of innovative data and analytics solutions for CRE, CMBS, CLO, and Lending markets." },
-      { title:"Associate Product Manager – Platform & Data", url:"https://www.trepp.com/joining-trepp?gh_jid=8186632", level:"associate", added:"2026-09-28", posted:"2026-09-08", years:2, summary:"Shape products from idea to impact: Own initiatives across the full lifecycle, from discovery and requirements gathering through testing, release, and post-launch evaluation." }
+      { title:"Product Management Analyst", url:"https://www.trepp.com/joining-trepp?gh_jid=8187266", level:"analyst", added:"2026-09-28", posted:"2026-09-18", years:1, summary:"Trepp is a leading provider of innovative data and analytics solutions for CRE, CMBS, CLO, and Lending markets." }
     ] },
   { id:"trimont", name:"Trimont", vertical:"lender",
     sub:"Trimont",
@@ -159,8 +140,8 @@ const COMPANIES = [
     notes:"Real-estate technology, brokerage or data provider \u2014 underwriting, transactions and market data.",
     jobs:[
       { title:"Associate Implementation Manager", url:"https://job-boards.greenhouse.io/vts/jobs/4723555005", level:"associate", added:"2026-09-28", posted:"2026-09-24", summary:"Drive Efficiency with AI - Approach every task with an AI-first mindset. Look for opportunities to leverage AI & Automation Tools to automate data collection, streamline workflows, and…" },
-      { title:"Senior Manager, Solutions Consultant - Activate", url:"https://job-boards.greenhouse.io/vts/jobs/4713181005", level:"senior", added:"2026-09-28", posted:"2026-07-08", summary:"VTS is seeking a Senior Manager, Solutions Consultant - Activate to assist and translate new business opportunity into a successful deployment plan across VTS Activate - the platform that…" },
-      { title:"Senior Technical Solutions Consultant", url:"https://job-boards.greenhouse.io/vts/jobs/4704260005", level:"senior", added:"2026-09-28", posted:"2026-08-27", years:3, summary:"As a Senior Technical Solutions Consultant , you will be the principal technical liaison between our product, sales, and customer success teams." }
+      { title:"Director, Solutions Consultant", url:"https://job-boards.greenhouse.io/vts/jobs/4742631005", level:"senior", added:"2026-12-09", posted:"2026-11-10", summary:"Partner with the Account Executive as the solutions expert for complex and strategic deals, acting as the subject matter expert and partnering with customers to drive maximum value from our…" },
+      { title:"Senior Implementation Manager", url:"https://job-boards.greenhouse.io/vts/jobs/4748069005", level:"senior", added:"2026-12-09", posted:"2026-11-03", years:4, summary:"Implementation is a critical moment in the customer journey: it's where clients first see VTS deliver the value they bought, and where retention truly begins." }
     ] },
   { id:"wellingtonmanagement", name:"Wellington Management", vertical:"assetmgr",
     sub:"Wellington Management",
@@ -179,17 +160,75 @@ const COMPANIES = [
     notes:"The largest owner of commercial real estate in the world; the real-estate groups hire associates in New York.",
     jobs:[
       { title:"Real Estate - Portfolio Management (Valuations), Associate", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Real-Estate---Portfolio-Management--Valuations---Associate_45826", level:"associate", added:"2026-10-11", summary:"Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in…" }
+    ] },
+  { id:"anthropic", name:"Anthropic", vertical:"ai",
+    sub:"Claude \u2014 AI safety lab",
+    stage:"Series F", raised:"$18B+", lead:"Amazon",
+    badges:["Amazon","Google","Spark"],
+    totalRoles:1,
+    notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
+    jobs:[
+      { title:"Data Center Asset Management, Commercial Associate", url:"https://job-boards.greenhouse.io/anthropic/jobs/5468352008", level:"associate", added:"2026-12-09", posted:"2026-12-01", pay:{"min":320000,"max":405000,"interval":"year"}, paySource:"posted", summary:"Anthropic leases large data center campuses from developers, and our compute roadmap depends on those campuses being built, energized and handed over on schedule." }
+    ] },
+  { id:"costar", name:"CoStar", vertical:"proptech",
+    sub:"CoStar",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Real-estate data, underwriting or deal-workflow software \u2014 the tooling CRE investment and credit teams run on.",
+    jobs:[
+      { title:"Senior Product Manager", url:"https://job-boards.greenhouse.io/costar/jobs/6234758004", level:"senior", added:"2026-12-09", posted:"2026-10-26", summary:"Own major product initiatives, from defining the problem through launch and iteration. Partner closely with design and engineering from early exploration through launch." }
+    ] },
+  { id:"industrious", name:"Industrious", vertical:"saas",
+    sub:"Flex office real estate",
+    stage:"Acquired", raised:"$220M+ (CBRE)", lead:"CBRE",
+    badges:["CBRE"],
+    totalRoles:1,
+    notes:"NYC HQ. Flex workspace tech, global network.",
+    jobs:[
+      { title:"Head of Real Estate Transaction Management & Strategy", url:"https://jobs.ashbyhq.com/industrious/1ea5d48c-e262-40cf-be6d-665b58fe3402", level:"senior", added:"2026-12-09", posted:"2026-11-25", summary:"New York real estate is tight, expensive, and getting harder to win in, and Industrious is still growing its footprint across North America." }
+    ] },
+  { id:"krollbondratingagency", name:"Kroll Bond Rating Agency", vertical:"assetmgr",
+    sub:"Kroll Bond Rating Agency",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:2,
+    notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
+    jobs:[
+      { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" },
+      { title:"CMBS -  Associate Director (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8885585002", level:"senior", added:"2026-12-09", posted:"2026-11-20", pay:{"min":120000,"max":160000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS - Associate Director (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, New York, United States Summary/Overview : Kroll Bond…" }
+    ] },
+  { id:"obligo", name:"Obligo", vertical:"proptech",
+    sub:"Obligo",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:2,
+    notes:"Rental, payments or e-commerce-funnel platform \u2014 application, deposit and order records.",
+    jobs:[
+      { title:"Product Manager - Platform", url:"https://job-boards.greenhouse.io/obligo/jobs/5836724004", level:"associate", added:"2026-12-09", posted:"2026-11-30", summary:"Spend real time with property managers, learning how their buildings run and where renting breaks down Build strong relationships with partners and property management companies: run…" },
+      { title:"Product Manager – Renter Growth & Conversion", url:"https://job-boards.greenhouse.io/obligo/jobs/6192810004", level:"associate", added:"2026-12-09", posted:"2026-11-06", pay:{"min":140000,"max":170000,"interval":"year"}, paySource:"posted", summary:"We're looking for a Senior Product Manager to define how renters experience and choose Obligo, building the strategy and systems that turn awareness into adoption across every PMS and…" }
+    ] },
+  { id:"stripe", name:"Stripe", vertical:"fintech",
+    sub:"Payments + financial infra",
+    stage:"Late stage", raised:"$8.7B", lead:"Sequoia",
+    badges:["Sequoia","a16z","General Catalyst"],
+    totalRoles:1,
+    notes:"Payments at planet scale. Distributed systems, idempotency, money.",
+    jobs:[
+      { title:"Real Estate Transactions Manager", url:"https://stripe.com/jobs/search?gh_jid=8393866", level:"associate", added:"2026-12-09", posted:"2026-11-19", years:3, summary:"About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept…" }
     ] }
 ];
 
 /* ---------- COMPANY DOMAINS (favicon CDN lookup) ---------- */
 const COMPANY_DOMAINS = {
-  altusgroup:"altusgroup.com", arborrealtytrust:"arbor.com", blackrock:"blackrock.com",
-  blackstone:"blackstone.com", carlylegroup:"carlyle.com", compstak:"compstak.com",
-  dealpath:"dealpath.com", eliseai:"eliseai.com", mercury:"mercury.com",
-  oaknorth:"oaknorth.com", plaid:"plaid.com", rxr:"rxr.com",
-  situsamc:"situsamc.com", stepstonegroup:"stepstonegroup.com", trepp:"trepp.com",
-  trimont:"trimont.com", vts:"vts.com",
+  altusgroup:"altusgroup.com", anthropic:"anthropic.com", arborrealtytrust:"arbor.com",
+  blackrock:"blackrock.com", blackstone:"blackstone.com", carlylegroup:"carlyle.com",
+  compstak:"compstak.com", costar:"costar.ai", dealpath:"dealpath.com",
+  eliseai:"eliseai.com", industrious:"industriousoffice.com", mercury:"mercury.com",
+  oaknorth:"oaknorth.com", obligo:"obligo.com", plaid:"plaid.com",
+  rxr:"rxr.com", situsamc:"situsamc.com", stepstonegroup:"stepstonegroup.com",
+  stripe:"stripe.com", trepp:"trepp.com", trimont:"trimont.com",
+  vts:"vts.com",
 };
 
 window.ALAN_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
