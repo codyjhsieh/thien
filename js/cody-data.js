@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-09';
+const COMPANIES_VERIFIED_AT = '2026-12-10';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -172,15 +172,6 @@ const COMPANIES = [
     jobs:[
       { title:"Clinical Content Reviewer (PRN Role) Internal Medicine, Family Medicine, Emergency Medicine, Pediatrics, OB/GYN", url:"https://job-boards.greenhouse.io/elsevier/jobs/8222282003", level:"entry", added:"2026-12-09", posted:"2026-12-08", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"In this role, you will work closely with Elsevier Health data and content teams to ensure accuracy of content." }
     ] },
-  { id:"meridianlink", name:"MeridianLink", vertical:"security",
-    sub:"MeridianLink",
-    stage:"\u2014", raised:"\u2014", lead:"\u2014",
-    badges:[],
-    totalRoles:1,
-    notes:"Security, government-services or banking-software operator \u2014 scheduling and case files.",
-    jobs:[
-      { title:"Client Support Specialist II", url:"https://jobs.ashbyhq.com/meridianlink/c1cffd2d-4a28-4622-b58f-33825bb0a32e", level:"mid", added:"2026-12-09", posted:"2026-11-20", pay:{"min":47130,"max":62700,"interval":"year"}, paySource:"posted", summary:"The Client Support Specialist II serves as the first line of defense in resolving customer issues and addressing inquiries for MeridianLink mortgage." }
-    ] },
   { id:"ramp", name:"Ramp", vertical:"fintech",
     sub:"Corporate cards + finance ops",
     stage:"Series E", raised:"$1.3B", lead:"Founders Fund",
@@ -217,6 +208,15 @@ const COMPANIES = [
     notes:"Bellevue HQ, NYC hires.",
     jobs:[
       { title:"Technical Support Specialist II (12 month FTC)", url:"https://job-boards.greenhouse.io/smartsheet/jobs/8465823", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":19.55,"max":28.75,"interval":"hour"}, paySource:"estimate", years:1, summary:"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents." }
+    ] },
+  { id:"hungryroot", name:"Hungryroot", vertical:"consumer",
+    sub:"AI-personalized grocery + meal delivery",
+    stage:"Late stage", raised:"$70M+", lead:"L Catterton",
+    badges:["L Catterton","Lightspeed"],
+    totalRoles:1,
+    notes:"NYC-HQ profitable meal-kit + grocery hybrid personalized by AI recs.",
+    jobs:[
+      { title:"Recipe Reviewer (Contract)", url:"https://job-boards.greenhouse.io/hungryroot/jobs/6285925004", level:"entry", added:"2026-12-10", posted:"2026-12-09", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"Hungryroot is looking for a Recipe Reviewer (Contractor) Hungryroot to help make sure every recipe we serve is accurate, safe and satisfying to cook." }
     ] }
 ];
 
@@ -226,12 +226,12 @@ const COMPANY_DOMAINS = {
   bloomerang:"bloomerang.com", camber:"camber.com", cleargov:"cleargov.com",
   connectwise:"connectwise.com", deepgram:"deepgram.com", dotmatics:"dotmatics.com",
   elsevier:"elsevier.com", enginegroup:"engine.com", foodsmart:"foodsmart.com",
-  greatminds:"greatminds.io", handshake:"joinhandshake.com", lightspeedsystems:"lightspeedsystems.com",
-  medrio:"medrio.com", meridianlink:"meridianlink.com", openloophealth:"openloophealth.com",
-  osano:"osano.com", ramp:"ramp.com", runway:"runwayml.com",
-  sanabenefits:"sanabenefits.com", sitecore:"sitecore.com", slate:"slate.com",
-  smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com",
-  vanta:"vanta.com", wealthfront:"wealthfront.com",
+  greatminds:"greatminds.io", handshake:"joinhandshake.com", hungryroot:"hungryroot.com",
+  lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com", meridianlink:"meridianlink.com",
+  openloophealth:"openloophealth.com", osano:"osano.com", ramp:"ramp.com",
+  runway:"runwayml.com", sanabenefits:"sanabenefits.com", sitecore:"sitecore.com",
+  slate:"slate.com", smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com",
+  talkspace:"talkspace.com", vanta:"vanta.com", wealthfront:"wealthfront.com",
 };
 
 window.CODY_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };

@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-09';
+const COMPANIES_VERIFIED_AT = '2026-12-10';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -192,11 +192,10 @@ const COMPANIES = [
     sub:"Kroll Bond Rating Agency",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:2,
+    totalRoles:1,
     notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
     jobs:[
-      { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" },
-      { title:"CMBS -  Associate Director (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8885585002", level:"senior", added:"2026-12-09", posted:"2026-11-20", pay:{"min":120000,"max":160000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS - Associate Director (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, New York, United States Summary/Overview : Kroll Bond…" }
+      { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" }
     ] },
   { id:"obligo", name:"Obligo", vertical:"proptech",
     sub:"Obligo",
@@ -216,19 +215,28 @@ const COMPANIES = [
     notes:"Payments at planet scale. Distributed systems, idempotency, money.",
     jobs:[
       { title:"Real Estate Transactions Manager", url:"https://stripe.com/jobs/search?gh_jid=8393866", level:"associate", added:"2026-12-09", posted:"2026-11-19", years:3, summary:"About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept…" }
+    ] },
+  { id:"brex", name:"Brex", vertical:"fintech",
+    sub:"Corporate cards + spend mgmt (acq. by Capital One Apr 2026)",
+    stage:"Series D", raised:"$1.5B", lead:"DST",
+    badges:["YC","DST","Greenoaks"],
+    totalRoles:1,
+    notes:"Cards, banking, expense. Now part of Capital One; still hiring under Brex brand. PCI, ledger, large eng org.",
+    jobs:[
+      { title:"Staff Product Manager, Growth (Onboarding & Credit)", url:"https://www.brex.com/careers/8980176002?gh_jid=8980176002", level:"associate", added:"2026-12-10", posted:"2026-12-09", years:7, summary:"As a Staff Product Manager on our Growth team, you will operate at the intersection of product strategy, technical depth, and business impact." }
     ] }
 ];
 
 /* ---------- COMPANY DOMAINS (favicon CDN lookup) ---------- */
 const COMPANY_DOMAINS = {
   altusgroup:"altusgroup.com", anthropic:"anthropic.com", arborrealtytrust:"arbor.com",
-  blackrock:"blackrock.com", blackstone:"blackstone.com", carlylegroup:"carlyle.com",
-  compstak:"compstak.com", costar:"costar.ai", dealpath:"dealpath.com",
-  eliseai:"eliseai.com", industrious:"industriousoffice.com", mercury:"mercury.com",
-  oaknorth:"oaknorth.com", obligo:"obligo.com", plaid:"plaid.com",
-  rxr:"rxr.com", situsamc:"situsamc.com", stepstonegroup:"stepstonegroup.com",
-  stripe:"stripe.com", trepp:"trepp.com", trimont:"trimont.com",
-  vts:"vts.com",
+  blackrock:"blackrock.com", blackstone:"blackstone.com", brex:"brex.com",
+  carlylegroup:"carlyle.com", compstak:"compstak.com", costar:"costar.ai",
+  dealpath:"dealpath.com", eliseai:"eliseai.com", industrious:"industriousoffice.com",
+  mercury:"mercury.com", oaknorth:"oaknorth.com", obligo:"obligo.com",
+  plaid:"plaid.com", rxr:"rxr.com", situsamc:"situsamc.com",
+  stepstonegroup:"stepstonegroup.com", stripe:"stripe.com", trepp:"trepp.com",
+  trimont:"trimont.com", vts:"vts.com",
 };
 
 window.ALAN_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
