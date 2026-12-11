@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-10';
+const COMPANIES_VERIFIED_AT = '2026-12-11';
 const COMPANIES = [
   { id:"believer", name:"Believer Entertainment", vertical:"gaming",
     sub:"The Prodigal \u2014 new IP",
@@ -66,15 +66,6 @@ const COMPANIES = [
     notes:"Veteran-heavy new studio staffing a AAA narrative title from zero.",
     jobs:[
       { title:"Senior Narrative Gameplay Animator (Project Hire)", url:"https://job-boards.greenhouse.io/thatsnomoonentertainment/jobs/6186777004", level:"senior", added:"2026-09-19", posted:"2026-09-16", remote:true, loc:"Los Angeles or Remote (United States)" }
-    ] },
-  { id:"vrchat", name:"VRChat", vertical:"immersive",
-    sub:"Social VR worlds",
-    stage:"Series D", raised:"$100M", lead:"Anthos Capital",
-    badges:["Anthos","Makers Fund"],
-    totalRoles:1,
-    notes:"Avatar + world art for a user-generated 3D platform.",
-    jobs:[
-      { title:"Unity Technical Artist, Event Pipeline", url:"https://jobs.lever.co/vrchat/e9aecc1d-9e3f-4232-95ea-01fff6dfe222", level:"mid", added:"2026-09-19", posted:"2026-09-10", remote:true, loc:"Anywhere Anywhere" }
     ] },
   { id:"tripledot", name:"Tripledot Studios", vertical:"gaming",
     sub:"Mobile puzzle + casual games",

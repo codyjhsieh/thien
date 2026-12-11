@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-10';
+const COMPANIES_VERIFIED_AT = '2026-12-11';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -83,15 +83,6 @@ const COMPANIES = [
     jobs:[
       { title:"HRIS Analyst", url:"https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2", level:"mid", added:"2026-09-19", posted:"2026-09-17", pay:{"min":110000,"max":155000,"interval":"year"}, paySource:"posted", years:3 },
       { title:"Product Operations Specialist | Procurement", url:"https://jobs.ashbyhq.com/ramp/871d2fc8-def8-4837-a9b0-7cc4fe126c2b", level:"mid", added:"2026-09-23", posted:"2026-09-23", pay:{"min":128000,"max":180000,"interval":"year"}, paySource:"posted" }
-    ] },
-  { id:"brex", name:"Brex", vertical:"fintech",
-    sub:"Corporate cards + spend mgmt (acq. by Capital One Apr 2026)",
-    stage:"Series D", raised:"$1.5B", lead:"DST",
-    badges:["YC","DST","Greenoaks"],
-    totalRoles:1,
-    notes:"Cards, banking, expense. Now part of Capital One; still hiring under Brex brand. PCI, ledger, large eng org.",
-    jobs:[
-      { title:"Analyst, Banking Operations (Domestic)", url:"https://www.brex.com/careers/8924533002?gh_jid=8924533002", level:"mid", added:"2026-12-09", posted:"2026-12-01", years:1 }
     ] },
   { id:"datadog", name:"Datadog", vertical:"devtools",
     sub:"Cloud monitoring (NASDAQ)",
@@ -285,11 +276,12 @@ const COMPANIES = [
     sub:"Sports betting / gaming",
     stage:"Public", raised:"(Flutter subsidiary)", lead:"Flutter",
     badges:["Flutter","LSE"],
-    totalRoles:2,
+    totalRoles:3,
     notes:"NYC HQ. Leading US sportsbook, real-time betting infra.",
     jobs:[
       { title:"Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8258623", level:"mid", added:"2026-12-09", posted:"2026-10-30", years:2 },
-      { title:"Product Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8325673", level:"mid", added:"2026-12-09", posted:"2026-11-05", years:2 }
+      { title:"Product Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8325673", level:"mid", added:"2026-12-09", posted:"2026-11-05", years:2 },
+      { title:"Commercial Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8412171", level:"mid", added:"2026-12-11", posted:"2026-12-10", years:1 }
     ] },
   { id:"flexport", name:"Flexport", vertical:"saas",
     sub:"Freight + logistics tech",
@@ -322,7 +314,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:96,
+    totalRoles:95,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016076326", level:"mid", added:"2026-10-13", posted:"2026-10-13" },
@@ -358,8 +350,6 @@ const COMPANIES = [
       { title:"Analyst, Service Desk Operations", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179957", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
       { title:"ASSISTANT COMMISSIONER FOR STRATEGIC PLANNING AND PROCUREMENT", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518396", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016392016", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
-      { title:"Budget Analyst for the Division of Budget & Program Operations (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751816", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
-      { title:"Bureau of Bridges-Performance Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301676", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021946", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
       { title:"Business Analyst for the Division of HPDTech (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990566", level:"mid", added:"2026-12-09", posted:"2026-11-20" },
@@ -390,11 +380,9 @@ const COMPANIES = [
       { title:"NYCAPS Systems Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016173271", level:"mid", added:"2026-12-09", posted:"2026-10-16" },
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054566", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054556", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
-      { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751516", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
       { title:"Payroll Funding Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016391996", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
       { title:"PEOPLE DATA & STRATEGY ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016296076", level:"mid", added:"2026-12-09", posted:"2026-10-21" },
       { title:"Personnel Analyst (Investigations)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016717101", level:"mid", added:"2026-12-09", posted:"2026-11-07", years:10 },
-      { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211426", level:"mid", added:"2026-12-09", posted:"2026-12-03" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148916", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017053946", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021601", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
@@ -418,9 +406,12 @@ const COMPANIES = [
       { title:"Analyst, Procurement Reform", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333151", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Bureau of Bridges- PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333326", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"BUREAU OF BRIDGES-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333246", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
-      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333496", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
-      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332991", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
-      { title:"Quality Improvement Analyst, Bureau of Vital Statistics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333436", level:"mid", added:"2026-12-10", posted:"2026-12-09" }
+      { title:"Quality Improvement Analyst, Bureau of Vital Statistics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333436", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
+      { title:"Budget Analyst for the Division of Budget & Program Operations (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389396", level:"mid", added:"2026-12-11", posted:"2026-12-11" },
+      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362356", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
+      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362346", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
+      { title:"Bureau of Bridges-Performance Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362196", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
+      { title:"Economic Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362546", level:"mid", added:"2026-12-11", posted:"2026-12-10" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -521,7 +512,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC card-issuing platform (Privacy.com lineage). Payments + compliance + APIs.",
     jobs:[
-      { title:"Business Operations Associate, Program Management", url:"https://job-boards.greenhouse.io/lithic/jobs/6164377004", level:"entry", added:"2026-08-27", posted:"2026-08-26" }
+      { title:"Business Operations Associate, Privacy.com", url:"https://job-boards.greenhouse.io/lithic/jobs/6288887004", level:"entry", added:"2026-12-11", posted:"2026-12-10", pay:{"min":71000,"max":125000,"interval":"year"}, paySource:"posted", years:0 }
     ] },
   { id:"vercel", name:"Vercel", vertical:"devtools",
     sub:"Frontend cloud / Next.js",
@@ -594,7 +585,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC HQ. T-bill yield for startups.",
     jobs:[
-      { title:"Operations Analyst - New graduates", url:"https://jobs.ashbyhq.com/meow/8595a838-6191-4415-a299-c77a7cd6fc15", level:"mid", added:"2026-12-09", posted:"2026-11-30", years:1 }
+      { title:"Operations Analyst", url:"https://jobs.ashbyhq.com/meow/4b4c8714-f81a-42e4-9257-bb4ccb7d9397", level:"mid", added:"2026-12-11", posted:"2026-12-10", years:1 }
     ] },
   { id:"mongodb", name:"MongoDB", vertical:"devtools",
     sub:"Document database (NASDAQ)",
@@ -668,7 +659,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC HQ.",
     jobs:[
-      { title:"Data Analyst, Associate - Private Equity Technology", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Data-Analyst--Associate---Private-Equity-Technology_43933-2", level:"entry", added:"2026-10-01" }
+      { title:"Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625", level:"entry", added:"2026-12-11", years:3 }
     ] },
   { id:"drw", name:"DRW", vertical:"fintech",
     sub:"Principal trading firm",

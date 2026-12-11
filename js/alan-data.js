@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-10';
+const COMPANIES_VERIFIED_AT = '2026-12-11';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -224,6 +224,15 @@ const COMPANIES = [
     notes:"Cards, banking, expense. Now part of Capital One; still hiring under Brex brand. PCI, ledger, large eng org.",
     jobs:[
       { title:"Staff Product Manager, Growth (Onboarding & Credit)", url:"https://www.brex.com/careers/8980176002?gh_jid=8980176002", level:"associate", added:"2026-12-10", posted:"2026-12-09", years:7, summary:"As a Staff Product Manager on our Growth team, you will operate at the intersection of product strategy, technical depth, and business impact." }
+    ] },
+  { id:"sixthstreet", name:"Sixth Street", vertical:"assetmgr",
+    sub:"Sixth Street",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Institutional investor or bank with a real-estate investment arm \u2014 acquisitions, portfolio and capital-markets work.",
+    jobs:[
+      { title:"Asset Based Finance - CRE Debt Associate", url:"https://sixthstreet.wd1.myworkdayjobs.com/en-US/SixthstreetCareers/job/New-York-NY/Asset-Based-Finance-Associate_JR00198", level:"associate", added:"2026-12-11" }
     ] }
 ];
 
@@ -235,8 +244,8 @@ const COMPANY_DOMAINS = {
   dealpath:"dealpath.com", eliseai:"eliseai.com", industrious:"industriousoffice.com",
   mercury:"mercury.com", oaknorth:"oaknorth.com", obligo:"obligo.com",
   plaid:"plaid.com", rxr:"rxr.com", situsamc:"situsamc.com",
-  stepstonegroup:"stepstonegroup.com", stripe:"stripe.com", trepp:"trepp.com",
-  trimont:"trimont.com", vts:"vts.com",
+  sixthstreet:"sixthstreet.com", stepstonegroup:"stepstonegroup.com", stripe:"stripe.com",
+  trepp:"trepp.com", trimont:"trimont.com", vts:"vts.com",
 };
 
 window.ALAN_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
