@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-11';
+const COMPANIES_VERIFIED_AT = '2026-12-12';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:21,
+    totalRoles:23,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -49,7 +49,9 @@ const COMPANIES = [
       { title:"Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5498585008", level:"mid", added:"2026-12-09", posted:"2026-12-03", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance", url:"https://job-boards.greenhouse.io/anthropic/jobs/5494145008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Strategy & Operations Lead, Marketplace and Tech Partnerships", url:"https://job-boards.greenhouse.io/anthropic/jobs/5497273008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":270000,"max":310000,"interval":"year"}, paySource:"posted" },
-      { title:"Safeguards Enforcement Analyst, Conventional Weapons", url:"https://job-boards.greenhouse.io/anthropic/jobs/5503554008", level:"mid", added:"2026-12-10", posted:"2026-12-09", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" }
+      { title:"Safeguards Enforcement Analyst, Conventional Weapons", url:"https://job-boards.greenhouse.io/anthropic/jobs/5503554008", level:"mid", added:"2026-12-10", posted:"2026-12-09", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
+      { title:"Discovery Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5507727008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":140000,"max":180000,"interval":"year"}, paySource:"posted", years:2 },
+      { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" }
     ] },
   { id:"rilla", name:"Rilla", vertical:"ai",
     sub:"AI for field-sales coaching",
@@ -228,10 +230,9 @@ const COMPANIES = [
     sub:"Marketplace for handmade + vintage (NASDAQ: ETSY)",
     stage:"Public", raised:"$307M pre-IPO", lead:"NASDAQ",
     badges:["NASDAQ","S&P MidCap"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"Brooklyn HQ. Recommendations, search, payments, ML \u2014 strong Python culture.",
     jobs:[
-      { title:"Market Research Analyst III", url:"https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Brooklyn-New-York/Market-Research-Analyst-III_JR5819-1", level:"mid", added:"2026-08-28" },
       { title:"Analyst, Strategic Finance", url:"https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Brooklyn-New-York/Analyst--Strategic-Finance_JR6187-1", level:"mid", added:"2026-12-10", years:2 }
     ] },
   { id:"nbcuniversal", name:"Comcast (NBCUniversal)", vertical:"media",
@@ -314,10 +315,9 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:95,
+    totalRoles:97,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
-      { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016076326", level:"mid", added:"2026-10-13", posted:"2026-10-13" },
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
       { title:"Junior Data Analytics & Automation Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990286", level:"entry", added:"2026-12-09", posted:"2026-11-20" },
       { title:"Procurement Associate", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119176", level:"entry", added:"2026-12-09", posted:"2026-11-28" },
@@ -392,7 +392,6 @@ const COMPANIES = [
       { title:"PROCUREMENT LIAISON", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751746", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
       { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016488781", level:"mid", added:"2026-12-09", posted:"2026-10-29" },
       { title:"Project Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301656", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
-      { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455716", level:"mid", added:"2026-12-09", posted:"2026-10-28" },
       { title:"Quality Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266941", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455946", level:"mid", added:"2026-12-09", posted:"2026-10-28" },
       { title:"Revenue Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016930026", level:"mid", added:"2026-12-09", posted:"2026-11-18" },
@@ -404,14 +403,18 @@ const COMPANIES = [
       { title:"Analyst - Health", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333646", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Analyst - Personnel Planning", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333636", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Analyst, Procurement Reform", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333151", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
-      { title:"Bureau of Bridges- PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333326", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"BUREAU OF BRIDGES-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333246", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Quality Improvement Analyst, Bureau of Vital Statistics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333436", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Budget Analyst for the Division of Budget & Program Operations (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389396", level:"mid", added:"2026-12-11", posted:"2026-12-11" },
-      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362356", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
       { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362346", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
       { title:"Bureau of Bridges-Performance Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362196", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
-      { title:"Economic Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362546", level:"mid", added:"2026-12-11", posted:"2026-12-10" }
+      { title:"Economic Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362546", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
+      { title:"Analyst - Fire", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389781", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
+      { title:"Analyst - Libraries and Culturals", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389622", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
+      { title:"Appian Dev-Reporting & Analytics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413136", level:"mid", added:"2026-12-12", posted:"2026-12-12" },
+      { title:"Bureau of Bridges- PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389576", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
+      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389626", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -591,10 +594,11 @@ const COMPANIES = [
     sub:"Document database (NASDAQ)",
     stage:"Public", raised:"$311M pre-IPO", lead:"Sequoia",
     badges:["NASDAQ","Sequoia","Union Square"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Public co. Database internals, distributed systems.",
     jobs:[
-      { title:"Financial Analyst, P&T", url:"https://www.mongodb.com/careers/job/?gh_jid=8462952", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":64000,"max":127000,"interval":"year"}, paySource:"posted", years:0 }
+      { title:"Financial Analyst, P&T", url:"https://www.mongodb.com/careers/job/?gh_jid=8462952", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":64000,"max":127000,"interval":"year"}, paySource:"posted", years:0 },
+      { title:"Compensation Analyst", url:"https://www.mongodb.com/careers/job/?gh_jid=8400945", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":54000,"max":106000,"interval":"year"}, paySource:"posted", years:4 }
     ] },
   { id:"navan", name:"Navan", vertical:"saas",
     sub:"Business travel + expense",
@@ -909,14 +913,32 @@ const COMPANIES = [
     jobs:[
       { title:"Strategy & Operations - Launch", url:"https://job-boards.greenhouse.io/via/jobs/8912266002", level:"mid", added:"2026-12-09", posted:"2026-12-02", years:5 }
     ] },
-  { id:"wealthfront", name:"Wealthfront", vertical:"fintech",
-    sub:"Robo-advisor + cash mgmt (NASDAQ: WLTH)",
-    stage:"Public", raised:"$205M", lead:"Greylock",
-    badges:["Greylock","Index"],
+  { id:"brex", name:"Brex", vertical:"fintech",
+    sub:"Corporate cards + spend mgmt (acq. by Capital One Apr 2026)",
+    stage:"Series D", raised:"$1.5B", lead:"DST",
+    badges:["YC","DST","Greenoaks"],
     totalRoles:1,
-    notes:"Public co since Dec 2025. Robo-advisor + banking at $88B+ AUM. Algorithms + compliance + UX.",
+    notes:"Cards, banking, expense. Now part of Capital One; still hiring under Brex brand. PCI, ledger, large eng org.",
     jobs:[
-      { title:"Anti-Money Laundering Monitoring Analyst", url:"https://jobs.lever.co/wealthfront/26d453d0-f9df-4396-a655-70f6dbceb328", level:"mid", added:"2026-12-09", posted:"2026-08-13" }
+      { title:"Commissions Analyst", url:"https://www.brex.com/careers/8983321002?gh_jid=8983321002", level:"mid", added:"2026-12-12", posted:"2026-12-11", years:1 }
+    ] },
+  { id:"cognition", name:"Cognition", vertical:"ai",
+    sub:"Devin \u2014 autonomous SWE agent",
+    stage:"Series A", raised:"$196M", lead:"Founders Fund",
+    badges:["Founders Fund","8VC"],
+    totalRoles:1,
+    notes:"Autonomous code agent. Agent reliability + eval depth.",
+    jobs:[
+      { title:"Strategy & Operations, Customer Marketing", url:"https://jobs.ashbyhq.com/cognition/a4797878-8027-4334-8cc3-dd553cf722c6", level:"mid", added:"2026-12-12", posted:"2026-11-24" }
+    ] },
+  { id:"prosper-ai", name:"Prosper", vertical:"health",
+    sub:"AI voice agents for patient calls at health systems",
+    stage:"Seed", raised:"YC", lead:"Y Combinator",
+    badges:["YC"],
+    totalRoles:1,
+    notes:"YC S23. NYC.",
+    jobs:[
+      { title:"GTM Strategy & Operations Associate", url:"https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d", level:"entry", added:"2026-12-12", posted:"2026-12-12" }
     ] }
 ];
 
@@ -927,36 +949,37 @@ const COMPANY_DOMAINS = {
   baseten:"baseten.co", blackrock:"blackrock.com", blackstone:"blackstone.com",
   box:"box.com", braze:"braze.com", brex:"brex.com",
   capco:"capco.com", clear:"clearme.com", "cockroach-labs":"cockroachlabs.com",
-  "codes-health":"codeshealth.co", cohere:"cohere.com", commure:"commure.com",
-  coreweave:"coreweave.com", crusoe:"crusoe.ai", cursor:"cursor.com",
-  dashlane:"dashlane.com", databricks:"databricks.com", datadog:"datadoghq.com",
-  decagon:"decagon.ai", drw:"drw.com", elevenlabs:"elevenlabs.io",
-  equinox:"equinox.com", etsy:"etsy.com", faire:"faire.com",
-  fanduel:"fanduel.com", figma:"figma.com", flexport:"flexport.com",
-  "flow-traders":"flowtraders.com", garage:"garage.com", gemini:"gemini.com",
-  gusto:"gusto.com", hang:"hang.xyz", harvey:"harvey.ai",
-  hellofresh:"careers.hellofresh.com", hopper:"hopper.com", imc:"imc.com",
-  industrious:"industriousoffice.com", "jane-street":"janestreet.com", justworks:"justworks.com",
-  kalshi:"kalshi.com", linkedin:"linkedin.com", lithic:"lithic.com",
-  lovable:"lovable.dev", lyft:"lyft.com", meow:"meow.com",
-  mercury:"mercury.com", metropolis:"metropolis.io", middesk:"middesk.com",
-  modal:"modal.com", "modern-treasury":"moderntreasury.com", mongodb:"mongodb.com",
-  navan:"navan.com", "nyc-gov":"nyc.gov", octus:"octus.com",
-  okta:"okta.com", openai:"openai.com", oscar:"hioscar.com",
-  pagaya:"pagaya.com", palantir:"palantir.com", partiful:"partiful.com",
-  peloton:"onepeloton.com", perplexity:"perplexity.ai", pinterest:"pinterest.com",
-  plaid:"plaid.com", point72:"point72.com", pointone:"pointone.ai",
-  polymarket:"polymarket.com", ramp:"ramp.com", reddit:"reddit.com",
-  rho:"rho.co", ridgeline:"ridgelineapps.com", rilla:"rillavoice.com",
-  ripple:"ripple.com", scaleai:"scale.com", seatgeek:"seatgeek.com",
-  sisense:"sisense.com", socotec:"socotec.com", sofi:"sofi.com",
-  sonder:"sonder.com", sonymusic:"sonymusic.com", soundcloud:"soundcloud.com",
-  spotify:"spotify.com", squarespace:"squarespace.com", stripe:"stripe.com",
-  taboola:"taboola.com", talkspace:"talkspace.com", "the-trade-desk":"thetradedesk.com",
-  tomo:"tomo.com", turing:"turing.com", unitedmasters:"unitedmasters.com",
-  vercel:"vercel.com", verkada:"verkada.com", vestwell:"vestwell.com",
-  via:"ridewithvia.com", voxmedia:"voxmedia.com", warp:"warp.dev",
-  wealthfront:"wealthfront.com", zocdoc:"zocdoc.com",
+  "codes-health":"codeshealth.co", cognition:"cognition.ai", cohere:"cohere.com",
+  commure:"commure.com", coreweave:"coreweave.com", crusoe:"crusoe.ai",
+  cursor:"cursor.com", dashlane:"dashlane.com", databricks:"databricks.com",
+  datadog:"datadoghq.com", decagon:"decagon.ai", drw:"drw.com",
+  elevenlabs:"elevenlabs.io", equinox:"equinox.com", etsy:"etsy.com",
+  faire:"faire.com", fanduel:"fanduel.com", figma:"figma.com",
+  flexport:"flexport.com", "flow-traders":"flowtraders.com", garage:"garage.com",
+  gemini:"gemini.com", gusto:"gusto.com", hang:"hang.xyz",
+  harvey:"harvey.ai", hellofresh:"careers.hellofresh.com", hopper:"hopper.com",
+  imc:"imc.com", industrious:"industriousoffice.com", "jane-street":"janestreet.com",
+  justworks:"justworks.com", kalshi:"kalshi.com", linkedin:"linkedin.com",
+  lithic:"lithic.com", lovable:"lovable.dev", lyft:"lyft.com",
+  meow:"meow.com", mercury:"mercury.com", metropolis:"metropolis.io",
+  middesk:"middesk.com", modal:"modal.com", "modern-treasury":"moderntreasury.com",
+  mongodb:"mongodb.com", navan:"navan.com", "nyc-gov":"nyc.gov",
+  octus:"octus.com", okta:"okta.com", openai:"openai.com",
+  oscar:"hioscar.com", pagaya:"pagaya.com", palantir:"palantir.com",
+  partiful:"partiful.com", peloton:"onepeloton.com", perplexity:"perplexity.ai",
+  pinterest:"pinterest.com", plaid:"plaid.com", point72:"point72.com",
+  pointone:"pointone.ai", polymarket:"polymarket.com", "prosper-ai":"prosper.ai",
+  ramp:"ramp.com", reddit:"reddit.com", rho:"rho.co",
+  ridgeline:"ridgelineapps.com", rilla:"rillavoice.com", ripple:"ripple.com",
+  scaleai:"scale.com", seatgeek:"seatgeek.com", sisense:"sisense.com",
+  socotec:"socotec.com", sofi:"sofi.com", sonder:"sonder.com",
+  sonymusic:"sonymusic.com", soundcloud:"soundcloud.com", spotify:"spotify.com",
+  squarespace:"squarespace.com", stripe:"stripe.com", taboola:"taboola.com",
+  talkspace:"talkspace.com", "the-trade-desk":"thetradedesk.com", tomo:"tomo.com",
+  turing:"turing.com", unitedmasters:"unitedmasters.com", vercel:"vercel.com",
+  verkada:"verkada.com", vestwell:"vestwell.com", via:"ridewithvia.com",
+  voxmedia:"voxmedia.com", warp:"warp.dev", wealthfront:"wealthfront.com",
+  zocdoc:"zocdoc.com",
 };
 
 window.DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };

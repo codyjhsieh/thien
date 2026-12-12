@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-11';
+const COMPANIES_VERIFIED_AT = '2026-12-12';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -192,10 +192,11 @@ const COMPANIES = [
     sub:"Kroll Bond Rating Agency",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
     jobs:[
-      { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" }
+      { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" },
+      { title:"CMBS - Analyst / Senior Analyst (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8976456002", level:"senior", added:"2026-12-12", posted:"2026-12-11", pay:{"min":80000,"max":110000,"interval":"year"}, paySource:"posted", years:0, summary:"Position Title: CMBS - Analyst / Senior Analyst (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, New York, United States Summary/Overview : KBRA…" }
     ] },
   { id:"obligo", name:"Obligo", vertical:"proptech",
     sub:"Obligo",

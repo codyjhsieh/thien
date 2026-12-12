@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-11';
+const COMPANIES_VERIFIED_AT = '2026-12-12';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -217,6 +217,15 @@ const COMPANIES = [
     notes:"NYC-HQ profitable meal-kit + grocery hybrid personalized by AI recs.",
     jobs:[
       { title:"Recipe Reviewer (Contract)", url:"https://job-boards.greenhouse.io/hungryroot/jobs/6285925004", level:"entry", added:"2026-12-10", posted:"2026-12-09", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"Hungryroot is looking for a Recipe Reviewer (Contractor) Hungryroot to help make sure every recipe we serve is accurate, safe and satisfying to cook." }
+    ] },
+  { id:"oscar", name:"Oscar Health", vertical:"health",
+    sub:"Tech-driven health insurance (NYSE)",
+    stage:"Public", raised:"$1.6B pre-IPO", lead:"Founders Fund",
+    badges:["NYSE","Founders Fund","General Catalyst"],
+    totalRoles:1,
+    notes:"Public co. Insurance platform with member-facing tech.",
+    jobs:[
+      { title:"Claims Processor I", url:"https://oscarhealth.com/careers/jobs?gh_jid=8353050", level:"entry", added:"2026-12-12", posted:"2026-12-11", pay:{"min":18,"max":26,"interval":"hour"}, paySource:"estimate", summary:"The Claims Processor 1 is responsible for accurately reviewing, processing, and adjudicating health insurance claims in compliance with company policies, contractual agreements, and…" }
     ] }
 ];
 
@@ -228,10 +237,11 @@ const COMPANY_DOMAINS = {
   elsevier:"elsevier.com", enginegroup:"engine.com", foodsmart:"foodsmart.com",
   greatminds:"greatminds.io", handshake:"joinhandshake.com", hungryroot:"hungryroot.com",
   lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com", meridianlink:"meridianlink.com",
-  openloophealth:"openloophealth.com", osano:"osano.com", ramp:"ramp.com",
-  runway:"runwayml.com", sanabenefits:"sanabenefits.com", sitecore:"sitecore.com",
-  slate:"slate.com", smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com",
-  talkspace:"talkspace.com", vanta:"vanta.com", wealthfront:"wealthfront.com",
+  openloophealth:"openloophealth.com", osano:"osano.com", oscar:"hioscar.com",
+  ramp:"ramp.com", runway:"runwayml.com", sanabenefits:"sanabenefits.com",
+  sitecore:"sitecore.com", slate:"slate.com", smartsheet:"smartsheet.com",
+  smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com", vanta:"vanta.com",
+  wealthfront:"wealthfront.com",
 };
 
 window.CODY_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
