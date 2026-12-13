@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-12';
+const COMPANIES_VERIFIED_AT = '2026-12-13';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -315,7 +315,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:97,
+    totalRoles:98,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -383,7 +383,6 @@ const COMPANIES = [
       { title:"Payroll Funding Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016391996", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
       { title:"PEOPLE DATA & STRATEGY ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016296076", level:"mid", added:"2026-12-09", posted:"2026-10-21" },
       { title:"Personnel Analyst (Investigations)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016717101", level:"mid", added:"2026-12-09", posted:"2026-11-07", years:10 },
-      { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148916", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017053946", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021601", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518141", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
@@ -414,7 +413,9 @@ const COMPANIES = [
       { title:"Appian Dev-Reporting & Analytics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413136", level:"mid", added:"2026-12-12", posted:"2026-12-12" },
       { title:"Bureau of Bridges- PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389576", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
       { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389626", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
-      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" }
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
+      { title:"Analyst - Administration for Children’s Services (ACS)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413676", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
+      { title:"BOB-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413316", level:"mid", added:"2026-12-13", posted:"2026-12-12" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",

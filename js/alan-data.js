@@ -16,16 +16,17 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-12';
+const COMPANIES_VERIFIED_AT = '2026-12-13';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Listed REIT, owner-operator, brokerage or real-estate service firm \u2014 acquisitions, asset management and underwriting.",
     jobs:[
-      { title:"Real Estate Valuation Consultant, Advisory", url:"https://altusgroup.wd3.myworkdayjobs.com/en-US/Altusgroup/job/835----New-York/Sr-Consultant--Advisory_R0013790", level:"associate", added:"2026-09-28", summary:"Compensation Range: $65,000 - $95,000 Compensation Disclaimer: The salary range listed reflects the base pay for this role at Altus Group and is provided where required by local…" }
+      { title:"Real Estate Valuation Consultant, Advisory", url:"https://altusgroup.wd3.myworkdayjobs.com/en-US/Altusgroup/job/835----New-York/Sr-Consultant--Advisory_R0013790", level:"associate", added:"2026-09-28", summary:"Compensation Range: $65,000 - $95,000 Compensation Disclaimer: The salary range listed reflects the base pay for this role at Altus Group and is provided where required by local…" },
+      { title:"Senior Analyst, Real Estate Valuation", url:"https://altusgroup.wd3.myworkdayjobs.com/en-US/Altusgroup/job/835----New-York/Real-Estate-Valuation-Sr-Analyst_R0013903", level:"senior", added:"2026-12-13" }
     ] },
   { id:"arborrealtytrust", name:"Arbor Realty Trust", vertical:"lender",
     sub:"Arbor Realty Trust",
