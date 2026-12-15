@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-14';
+const COMPANIES_VERIFIED_AT = '2026-12-15';
 const COMPANIES = [
   { id:"believer", name:"Believer Entertainment", vertical:"gaming",
     sub:"The Prodigal \u2014 new IP",
@@ -52,11 +52,10 @@ const COMPANIES = [
     sub:"Journey / Sky: Children of the Light",
     stage:"Series B", raised:"$160M", lead:"Sequoia China",
     badges:["Sequoia","TPG"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"Small art-led team; character and environment craft is the whole product.",
     jobs:[
-      { title:"Technical Game Designer", url:"https://jobs.ashbyhq.com/thatgamecompany/22deed1d-6098-45eb-a04d-41634b23ec30", level:"mid", added:"2026-09-19", posted:"2026-07-07", remote:true, loc:"Remote - US" },
-      { title:"3D Character Artist (Mid-Senior)", url:"https://jobs.ashbyhq.com/thatgamecompany/36e101a4-c7ba-4884-8999-cd04abb979ee", level:"senior", added:"2026-09-19", posted:"2026-09-02", remote:true, loc:"Remote - US" }
+      { title:"Technical Game Designer", url:"https://jobs.ashbyhq.com/thatgamecompany/22deed1d-6098-45eb-a04d-41634b23ec30", level:"mid", added:"2026-09-19", posted:"2026-07-07", remote:true, loc:"Remote - US" }
     ] },
   { id:"thatsnomoonentertainment", name:"That's No Moon", vertical:"gaming",
     sub:"Unannounced narrative action game",

@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-14';
+const COMPANIES_VERIFIED_AT = '2026-12-15';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:23,
+    totalRoles:24,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -51,7 +51,8 @@ const COMPANIES = [
       { title:"Strategy & Operations Lead, Marketplace and Tech Partnerships", url:"https://job-boards.greenhouse.io/anthropic/jobs/5497273008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":270000,"max":310000,"interval":"year"}, paySource:"posted" },
       { title:"Safeguards Enforcement Analyst, Conventional Weapons", url:"https://job-boards.greenhouse.io/anthropic/jobs/5503554008", level:"mid", added:"2026-12-10", posted:"2026-12-09", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Discovery Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5507727008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":140000,"max":180000,"interval":"year"}, paySource:"posted", years:2 },
-      { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" }
+      { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
+      { title:"Workday Business Systems Analyst, PATT", url:"https://job-boards.greenhouse.io/anthropic/jobs/5509366008", level:"mid", added:"2026-12-15", posted:"2026-12-14" }
     ] },
   { id:"rilla", name:"Rilla", vertical:"ai",
     sub:"AI for field-sales coaching",
@@ -66,7 +67,7 @@ const COMPANIES = [
     sub:"Payments + financial infra",
     stage:"Late stage", raised:"$8.7B", lead:"Sequoia",
     badges:["Sequoia","a16z","General Catalyst"],
-    totalRoles:6,
+    totalRoles:7,
     notes:"Payments at planet scale. Distributed systems, idempotency, money.",
     jobs:[
       { title:"Accounts Receivable Analyst", url:"https://stripe.com/jobs/search?gh_jid=8375966", level:"mid", added:"2026-12-09", posted:"2026-11-19", years:8 },
@@ -74,7 +75,8 @@ const COMPANIES = [
       { title:"Finance & Strategy Analyst", url:"https://stripe.com/jobs/search?gh_jid=8397987", level:"mid", added:"2026-12-09", posted:"2026-11-25", years:5 },
       { title:"Marketing Strategy & Operations Business Partner, OCMO", url:"https://stripe.com/jobs/search?gh_jid=8329719", level:"mid", added:"2026-12-09", posted:"2026-12-02", years:10 },
       { title:"Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing", url:"https://stripe.com/jobs/search?gh_jid=8384782", level:"mid", added:"2026-12-09", posted:"2026-11-19", years:10 },
-      { title:"Product Strategy & Operations, Crypto S&O", url:"https://stripe.com/jobs/search?gh_jid=8421263", level:"mid", added:"2026-12-09", posted:"2026-11-27", pay:{"min":161637,"max":238700,"interval":"year"}, paySource:"posted" }
+      { title:"Product Strategy & Operations, Crypto S&O", url:"https://stripe.com/jobs/search?gh_jid=8421263", level:"mid", added:"2026-12-09", posted:"2026-11-27", pay:{"min":161637,"max":238700,"interval":"year"}, paySource:"posted" },
+      { title:"Finance & Strategy Analyst, Crypto", url:"https://stripe.com/jobs/search?gh_jid=8477964", level:"mid", added:"2026-12-15", posted:"2026-12-14" }
     ] },
   { id:"ramp", name:"Ramp", vertical:"fintech",
     sub:"Corporate cards + finance ops",
@@ -203,8 +205,8 @@ const COMPANIES = [
     totalRoles:2,
     notes:"Legal AI for top law firms; $11B valuation (Mar 2026). FDE-style deploys, document workflows, reasoning eval.",
     jobs:[
-      { title:"GTM Strategy & Operations", url:"https://jobs.ashbyhq.com/harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98", level:"mid", added:"2026-12-09", posted:"2026-11-04", pay:{"min":136000,"max":204000,"interval":"year"}, paySource:"posted", years:4 },
-      { title:"Sr. People Systems Analyst, Advanced Comp", url:"https://jobs.ashbyhq.com/harvey/994d18db-236e-4516-a949-ab6af1df3499", level:"mid", added:"2026-12-09", posted:"2026-11-21", pay:{"min":136000,"max":187000,"interval":"year"}, paySource:"posted", years:5 }
+      { title:"Sr. People Systems Analyst, Advanced Comp", url:"https://jobs.ashbyhq.com/harvey/994d18db-236e-4516-a949-ab6af1df3499", level:"mid", added:"2026-12-09", posted:"2026-11-21", pay:{"min":136000,"max":187000,"interval":"year"}, paySource:"posted", years:5 },
+      { title:"Deal Operations Analyst", url:"https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59", level:"mid", added:"2026-12-15", posted:"2026-12-15", pay:{"min":108300,"max":148950,"interval":"year"}, paySource:"posted", years:2 }
     ] },
   { id:"coreweave", name:"CoreWeave", vertical:"infra",
     sub:"Specialized GPU cloud (NASDAQ: CRWV)",
@@ -231,10 +233,11 @@ const COMPANIES = [
     sub:"Marketplace for handmade + vintage (NASDAQ: ETSY)",
     stage:"Public", raised:"$307M pre-IPO", lead:"NASDAQ",
     badges:["NASDAQ","S&P MidCap"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Brooklyn HQ. Recommendations, search, payments, ML \u2014 strong Python culture.",
     jobs:[
-      { title:"Analyst, Strategic Finance", url:"https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Brooklyn-New-York/Analyst--Strategic-Finance_JR6187-1", level:"mid", added:"2026-12-10", years:2 }
+      { title:"Analyst, Strategic Finance", url:"https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Brooklyn-New-York/Analyst--Strategic-Finance_JR6187-1", level:"mid", added:"2026-12-10", years:2 },
+      { title:"Data Analyst, Regulatory Operations", url:"https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Brooklyn-New-York/Data-Analyst--Regulatory-Operations_JR6207-1", level:"mid", added:"2026-12-15" }
     ] },
   { id:"nbcuniversal", name:"Comcast (NBCUniversal)", vertical:"media",
     sub:"Media + telecom (NASDAQ: CMCSA)",
@@ -590,7 +593,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC HQ. T-bill yield for startups.",
     jobs:[
-      { title:"Operations Analyst", url:"https://jobs.ashbyhq.com/meow/4b4c8714-f81a-42e4-9257-bb4ccb7d9397", level:"mid", added:"2026-12-11", posted:"2026-12-10", years:1 }
+      { title:"Operations Analyst", url:"https://jobs.ashbyhq.com/meow/c9d17bd6-3a9e-4d99-8e35-5b14acd444f1", level:"mid", added:"2026-12-15", posted:"2026-12-14", years:1 }
     ] },
   { id:"mongodb", name:"MongoDB", vertical:"devtools",
     sub:"Document database (NASDAQ)",
@@ -878,15 +881,6 @@ const COMPANIES = [
     notes:"Audio + creator platform. Streaming infra, recs, monetization.",
     jobs:[
       { title:"Analyst - Community Intelligence", url:"https://job-boards.greenhouse.io/soundcloud71/jobs/8933732002", level:"mid", added:"2026-12-09", posted:"2026-11-10", years:2 }
-    ] },
-  { id:"tomo", name:"Tomo", vertical:"fintech",
-    sub:"Mortgage origination tech",
-    stage:"Series B", raised:"$70M+", lead:"Ribbit",
-    badges:["Ribbit","DST"],
-    totalRoles:1,
-    notes:"NYC HQ. Mortgage stack rebuild.",
-    jobs:[
-      { title:"People Operations Analyst", url:"https://jobs.ashbyhq.com/tomo/0fd27c85-7d36-4077-8cbd-961da8d9e449", level:"mid", added:"2026-12-09", posted:"2026-12-02", pay:{"min":70000,"max":90000,"interval":"year"}, paySource:"posted", years:0 }
     ] },
   { id:"unitedmasters", name:"UnitedMasters", vertical:"media",
     sub:"Music distribution + artist services",

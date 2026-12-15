@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-14';
+const COMPANIES_VERIFIED_AT = '2026-12-15';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -235,6 +235,15 @@ const COMPANIES = [
     notes:"Institutional investor or bank with a real-estate investment arm \u2014 acquisitions, portfolio and capital-markets work.",
     jobs:[
       { title:"Asset Based Finance - CRE Debt Associate", url:"https://sixthstreet.wd1.myworkdayjobs.com/en-US/SixthstreetCareers/job/New-York-NY/Asset-Based-Finance-Associate_JR00198", level:"associate", added:"2026-12-11" }
+    ] },
+  { id:"communitypreservationcorpora", name:"Community Preservation Corporation", vertical:"operator",
+    sub:"Community Preservation Corporation",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Multifamily owner, operator or residential developer \u2014 acquisitions, development and asset management.",
+    jobs:[
+      { title:"Real Estate Finance & Investment Specialist (Multifamily Underwriting & Transaction Management)", url:"https://jobs.ashbyhq.com/community-preservation-corporation/9b59a699-3166-4b43-9ea1-62920b654352", level:"associate", added:"2026-12-15", posted:"2026-12-14", pay:{"min":90000,"max":110000,"interval":"year"}, paySource:"posted", summary:"The Community Preservation Corporation (CPC) believes stable and sustainable affordable housing is the foundation of strong communities, and we strive to contribute to comprehensive…" }
     ] }
 ];
 
@@ -242,12 +251,13 @@ const COMPANIES = [
 const COMPANY_DOMAINS = {
   altusgroup:"altusgroup.com", anthropic:"anthropic.com", arborrealtytrust:"arbor.com",
   blackrock:"blackrock.com", blackstone:"blackstone.com", brex:"brex.com",
-  carlylegroup:"carlyle.com", compstak:"compstak.com", costar:"costar.ai",
-  dealpath:"dealpath.com", eliseai:"eliseai.com", industrious:"industriousoffice.com",
-  mercury:"mercury.com", oaknorth:"oaknorth.com", obligo:"obligo.com",
-  plaid:"plaid.com", rxr:"rxr.com", situsamc:"situsamc.com",
-  sixthstreet:"sixthstreet.com", stepstonegroup:"stepstonegroup.com", stripe:"stripe.com",
-  trepp:"trepp.com", trimont:"trimont.com", vts:"vts.com",
+  carlylegroup:"carlyle.com", communitypreservationcorpora:"communitypreservationcorporation.com", compstak:"compstak.com",
+  costar:"costar.ai", dealpath:"dealpath.com", eliseai:"eliseai.com",
+  industrious:"industriousoffice.com", mercury:"mercury.com", oaknorth:"oaknorth.com",
+  obligo:"obligo.com", plaid:"plaid.com", rxr:"rxr.com",
+  situsamc:"situsamc.com", sixthstreet:"sixthstreet.com", stepstonegroup:"stepstonegroup.com",
+  stripe:"stripe.com", trepp:"trepp.com", trimont:"trimont.com",
+  vts:"vts.com",
 };
 
 window.ALAN_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
