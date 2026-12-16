@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-15';
+const COMPANIES_VERIFIED_AT = '2026-12-16';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -217,22 +217,31 @@ const COMPANIES = [
     notes:"NYC-HQ profitable meal-kit + grocery hybrid personalized by AI recs.",
     jobs:[
       { title:"Recipe Reviewer (Contract)", url:"https://job-boards.greenhouse.io/hungryroot/jobs/6285925004", level:"entry", added:"2026-12-10", posted:"2026-12-09", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"Hungryroot is looking for a Recipe Reviewer (Contractor) Hungryroot to help make sure every recipe we serve is accurate, safe and satisfying to cook." }
+    ] },
+  { id:"ambiencehealthcare", name:"Ambience Healthcare", vertical:"health",
+    sub:"Ambience Healthcare",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Revenue-cycle, intake or clinical-documentation platform \u2014 coding, claims and records.",
+    jobs:[
+      { title:"Executive Assistant to CRO", url:"https://jobs.ashbyhq.com/ambiencehealthcare/7ce2d1be-dcf2-4058-8da7-dab9efe1417f", level:"entry", added:"2026-12-16", posted:"2026-12-15", pay:{"min":116000,"max":145000,"interval":"year"}, paySource:"posted", summary:"We're looking for an Executive Assistant to support our Chief Revenue Officer (CRO) and also go-to-market leadership. This role is the operational backbone of the GTM org." }
     ] }
 ];
 
 /* ---------- COMPANY DOMAINS (favicon CDN lookup) ---------- */
 const COMPANY_DOMAINS = {
-  accessgroup:"accessgroup.com", alcumusgroup:"alcumusgroup.com", bazaarvoice:"bazaarvoice.com",
-  bloomerang:"bloomerang.com", camber:"camber.com", cleargov:"cleargov.com",
-  connectwise:"connectwise.com", deepgram:"deepgram.com", dotmatics:"dotmatics.com",
-  elsevier:"elsevier.com", enginegroup:"engine.com", foodsmart:"foodsmart.com",
-  greatminds:"greatminds.io", handshake:"joinhandshake.com", hungryroot:"hungryroot.com",
-  lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com", meridianlink:"meridianlink.com",
-  openloophealth:"openloophealth.com", osano:"osano.com", oscar:"hioscar.com",
-  ramp:"ramp.com", runway:"runwayml.com", sanabenefits:"sanabenefits.com",
-  sitecore:"sitecore.com", slate:"slate.com", smartsheet:"smartsheet.com",
-  smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com", vanta:"vanta.com",
-  wealthfront:"wealthfront.com",
+  accessgroup:"accessgroup.com", alcumusgroup:"alcumusgroup.com", ambiencehealthcare:"ambiencehealthcare.com",
+  bazaarvoice:"bazaarvoice.com", bloomerang:"bloomerang.com", camber:"camber.com",
+  cleargov:"cleargov.com", connectwise:"connectwise.com", deepgram:"deepgram.com",
+  dotmatics:"dotmatics.com", elsevier:"elsevier.com", enginegroup:"engine.com",
+  foodsmart:"foodsmart.com", greatminds:"greatminds.io", handshake:"joinhandshake.com",
+  hungryroot:"hungryroot.com", lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com",
+  meridianlink:"meridianlink.com", openloophealth:"openloophealth.com", osano:"osano.com",
+  oscar:"hioscar.com", ramp:"ramp.com", runway:"runwayml.com",
+  sanabenefits:"sanabenefits.com", sitecore:"sitecore.com", slate:"slate.com",
+  smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com",
+  vanta:"vanta.com", wealthfront:"wealthfront.com",
 };
 
 window.CODY_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
