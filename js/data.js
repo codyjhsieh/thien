@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-16';
+const COMPANIES_VERIFIED_AT = '2026-12-17';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:24,
+    totalRoles:25,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -52,7 +52,8 @@ const COMPANIES = [
       { title:"Safeguards Enforcement Analyst, Conventional Weapons", url:"https://job-boards.greenhouse.io/anthropic/jobs/5503554008", level:"mid", added:"2026-12-10", posted:"2026-12-09", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Discovery Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5507727008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":140000,"max":180000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
-      { title:"Workday Business Systems Analyst, PATT", url:"https://job-boards.greenhouse.io/anthropic/jobs/5509366008", level:"mid", added:"2026-12-15", posted:"2026-12-14" }
+      { title:"Workday Business Systems Analyst, PATT", url:"https://job-boards.greenhouse.io/anthropic/jobs/5509366008", level:"mid", added:"2026-12-15", posted:"2026-12-14" },
+      { title:"Corporate Finance & Strategy, Equity FP&A", url:"https://job-boards.greenhouse.io/anthropic/jobs/5512232008", level:"mid", added:"2026-12-17", posted:"2026-12-16" }
     ] },
   { id:"rilla", name:"Rilla", vertical:"ai",
     sub:"AI for field-sales coaching",
@@ -319,7 +320,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:93,
+    totalRoles:95,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -360,7 +361,6 @@ const COMPANIES = [
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119231", level:"mid", added:"2026-12-09", posted:"2026-11-28" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084086", level:"mid", added:"2026-12-09", posted:"2026-11-25" },
       { title:"Cell Site Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148316", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
-      { title:"COORDINATED ENTRY RESEARCH ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021786", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
       { title:"Data Analytics & Automation Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211256", level:"mid", added:"2026-12-09", posted:"2026-12-03" },
       { title:"Data Analytics & Automation Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990211", level:"mid", added:"2026-12-09", posted:"2026-11-20" },
       { title:"Data Analytics Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084136", level:"mid", added:"2026-12-09", posted:"2026-11-25" },
@@ -414,7 +414,10 @@ const COMPANIES = [
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
       { title:"Analyst - Administration for Children’s Services (ACS)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413676", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
       { title:"BOB-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413316", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
-      { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448293", level:"mid", added:"2026-12-16", posted:"2026-12-15" }
+      { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448293", level:"mid", added:"2026-12-16", posted:"2026-12-15" },
+      { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504161", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
+      { title:"Procurement Analyst Level 2", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477296", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
+      { title:"Records Analyst-Trainer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271", level:"mid", added:"2026-12-17", posted:"2026-12-17" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -597,8 +600,8 @@ const COMPANIES = [
     totalRoles:2,
     notes:"Public co. Database internals, distributed systems.",
     jobs:[
-      { title:"Financial Analyst, P&T", url:"https://www.mongodb.com/careers/job/?gh_jid=8462952", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":64000,"max":127000,"interval":"year"}, paySource:"posted", years:0 },
-      { title:"Compensation Analyst", url:"https://www.mongodb.com/careers/job/?gh_jid=8400945", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":54000,"max":106000,"interval":"year"}, paySource:"posted", years:4 }
+      { title:"Compensation Analyst", url:"https://www.mongodb.com/careers/job/?gh_jid=8400945", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":54000,"max":106000,"interval":"year"}, paySource:"posted", years:4 },
+      { title:"Business Operations Analyst", url:"https://www.mongodb.com/careers/job/?gh_jid=8488379", level:"mid", added:"2026-12-17", posted:"2026-12-16" }
     ] },
   { id:"navan", name:"Navan", vertical:"saas",
     sub:"Business travel + expense",
@@ -660,10 +663,11 @@ const COMPANIES = [
     sub:"Alt asset manager (NYSE: BX)",
     stage:"Public", raised:"(NYSE: BX)", lead:"NYSE",
     badges:["NYSE"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"NYC HQ.",
     jobs:[
-      { title:"Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625", level:"entry", added:"2026-12-11", years:3 }
+      { title:"Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625", level:"entry", added:"2026-12-11", years:3 },
+      { title:"Event Planner, Analyst - Corporate Affairs", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823", level:"mid", added:"2026-12-17" }
     ] },
   { id:"drw", name:"DRW", vertical:"fintech",
     sub:"Principal trading firm",
@@ -949,6 +953,15 @@ const COMPANIES = [
     notes:"Bank-data connectivity infra. Integration breadth, reliability.",
     jobs:[
       { title:"Business Operations", url:"https://jobs.ashbyhq.com/plaid/6b08e0e9-2159-4002-bf54-b30dd5bda80c", level:"mid", added:"2026-12-16", posted:"2026-12-15", pay:{"min":162000,"max":237000,"interval":"year"}, paySource:"posted" }
+    ] },
+  { id:"robinhood", name:"Robinhood", vertical:"fintech",
+    sub:"Retail brokerage (NASDAQ)",
+    stage:"Public", raised:"$5.6B pre-IPO", lead:"DST",
+    badges:["NASDAQ","DST","Sequoia"],
+    totalRoles:1,
+    notes:"Public co. Markets infra, latency, identity.",
+    jobs:[
+      { title:"Finance & Strategy Analyst", url:"https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660", level:"mid", added:"2026-12-17", posted:"2026-12-16" }
     ] }
 ];
 
@@ -981,15 +994,15 @@ const COMPANY_DOMAINS = {
   pointone:"pointone.ai", polymarket:"polymarket.com", "prosper-ai":"prosper.ai",
   ramp:"ramp.com", reddit:"reddit.com", rho:"rho.co",
   ridgeline:"ridgelineapps.com", rilla:"rillavoice.com", ripple:"ripple.com",
-  scaleai:"scale.com", seatgeek:"seatgeek.com", sisense:"sisense.com",
-  socotec:"socotec.com", sofi:"sofi.com", sonder:"sonder.com",
-  sonymusic:"sonymusic.com", soundcloud:"soundcloud.com", spotify:"spotify.com",
-  squarespace:"squarespace.com", stripe:"stripe.com", taboola:"taboola.com",
-  talkspace:"talkspace.com", "the-trade-desk":"thetradedesk.com", tomo:"tomo.com",
-  turing:"turing.com", unitedmasters:"unitedmasters.com", vercel:"vercel.com",
-  verkada:"verkada.com", vestwell:"vestwell.com", via:"ridewithvia.com",
-  voxmedia:"voxmedia.com", warp:"warp.dev", wealthfront:"wealthfront.com",
-  zocdoc:"zocdoc.com",
+  robinhood:"robinhood.com", scaleai:"scale.com", seatgeek:"seatgeek.com",
+  sisense:"sisense.com", socotec:"socotec.com", sofi:"sofi.com",
+  sonder:"sonder.com", sonymusic:"sonymusic.com", soundcloud:"soundcloud.com",
+  spotify:"spotify.com", squarespace:"squarespace.com", stripe:"stripe.com",
+  taboola:"taboola.com", talkspace:"talkspace.com", "the-trade-desk":"thetradedesk.com",
+  tomo:"tomo.com", turing:"turing.com", unitedmasters:"unitedmasters.com",
+  vercel:"vercel.com", verkada:"verkada.com", vestwell:"vestwell.com",
+  via:"ridewithvia.com", voxmedia:"voxmedia.com", warp:"warp.dev",
+  wealthfront:"wealthfront.com", zocdoc:"zocdoc.com",
 };
 
 window.DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };
