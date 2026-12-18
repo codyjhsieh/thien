@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-17';
+const COMPANIES_VERIFIED_AT = '2026-12-18';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -92,12 +92,13 @@ const COMPANIES = [
     sub:"Cloud monitoring (NASDAQ)",
     stage:"Public", raised:"$148M pre-IPO", lead:"Index",
     badges:["NASDAQ","Index","OpenView"],
-    totalRoles:3,
+    totalRoles:4,
     notes:"Public co. Time-series infra, alerting, observability depth.",
     jobs:[
       { title:"FP&A Analyst", url:"https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554", level:"mid", added:"2026-09-23", posted:"2026-09-22", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"FP&A Analyst GTM", url:"https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
-      { title:"FP&A Analyst, Cloud Finance", url:"https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 }
+      { title:"FP&A Analyst, Cloud Finance", url:"https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
+      { title:"Legal Operations Analyst", url:"https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463", level:"mid", added:"2026-12-18", posted:"2026-12-17" }
     ] },
   { id:"oscar", name:"Oscar Health", vertical:"health",
     sub:"Tech-driven health insurance (NYSE)",
@@ -387,7 +388,6 @@ const COMPANIES = [
       { title:"Procurement Assistant", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016787336", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
       { title:"Procurement Coordinator", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241876", level:"mid", added:"2026-12-09", posted:"2026-12-04" },
       { title:"PROCUREMENT LIAISON", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751746", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
-      { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016488781", level:"mid", added:"2026-12-09", posted:"2026-10-29" },
       { title:"Project Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301656", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Quality Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266941", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455946", level:"mid", added:"2026-12-09", posted:"2026-10-28" },
@@ -414,10 +414,11 @@ const COMPANIES = [
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
       { title:"Analyst - Administration for Children’s Services (ACS)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413676", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
       { title:"BOB-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413316", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
-      { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448293", level:"mid", added:"2026-12-16", posted:"2026-12-15" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504161", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
       { title:"Procurement Analyst Level 2", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477296", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
-      { title:"Records Analyst-Trainer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271", level:"mid", added:"2026-12-17", posted:"2026-12-17" }
+      { title:"Records Analyst-Trainer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
+      { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505086", level:"mid", added:"2026-12-18", posted:"2026-12-17" },
+      { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529406", level:"mid", added:"2026-12-18", posted:"2026-12-18" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",

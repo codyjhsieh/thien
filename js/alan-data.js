@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-17';
+const COMPANIES_VERIFIED_AT = '2026-12-18';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -98,13 +98,11 @@ const COMPANIES = [
     sub:"Situs AMC",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:4,
+    totalRoles:2,
     notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
     jobs:[
       { title:"AVP, CRE Loan Administration", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/AVP--Loan-Administrator_JR01410", level:"associate", added:"2026-09-28", years:2, summary:"SitusAMC is where the best and most passionate people come to transform our client’s businesses and their own careers." },
-      { title:"AVP, Warehouse Asset Management", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/AVP--Warehouse-Asset-Management_JR03050", level:"associate", added:"2026-09-28", years:5, summary:"SitusAMC is where the best and most passionate people come to transform our client’s businesses and their own careers." },
-      { title:"Senior Analyst, (CRE) Credit Distribution & Loan Syndication", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Senior-Analyst_JR03195", level:"senior", added:"2026-09-28", years:2, summary:"The Commercial Real Estate (CRE) Credit Distribution & Loan Syndication team is seeking a Senior Analyst / Associate to support the origination, structuring, and distribution of CRE credit…" },
-      { title:"Vice President, CMBS Underwriter", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Vice-President_JR03206", level:"senior", added:"2026-09-28", years:7, summary:"We are looking for a Vice President to support a leading originator and their team in screening, sizing, structuring, underwriting and documentation of potential CMBS Conduit CRE loan…" }
+      { title:"Senior Analyst, (CRE) Credit Distribution & Loan Syndication", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Senior-Analyst_JR03195", level:"senior", added:"2026-09-28", years:2, summary:"The Commercial Real Estate (CRE) Credit Distribution & Loan Syndication team is seeking a Senior Analyst / Associate to support the origination, structuring, and distribution of CRE credit…" }
     ] },
   { id:"stepstonegroup", name:"StepStone Group", vertical:"fintech",
     sub:"StepStone Group",
@@ -137,10 +135,9 @@ const COMPANIES = [
     sub:"VTS",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:3,
+    totalRoles:2,
     notes:"Real-estate technology, brokerage or data provider \u2014 underwriting, transactions and market data.",
     jobs:[
-      { title:"Associate Implementation Manager", url:"https://job-boards.greenhouse.io/vts/jobs/4723555005", level:"associate", added:"2026-09-28", posted:"2026-09-24", summary:"Drive Efficiency with AI - Approach every task with an AI-first mindset. Look for opportunities to leverage AI & Automation Tools to automate data collection, streamline workflows, and…" },
       { title:"Director, Solutions Consultant", url:"https://job-boards.greenhouse.io/vts/jobs/4742631005", level:"senior", added:"2026-12-09", posted:"2026-11-10", summary:"Partner with the Account Executive as the solutions expert for complex and strategic deals, acting as the subject matter expert and partnering with customers to drive maximum value from our…" },
       { title:"Senior Implementation Manager", url:"https://job-boards.greenhouse.io/vts/jobs/4748069005", level:"senior", added:"2026-12-09", posted:"2026-11-03", years:4, summary:"Implementation is a critical moment in the customer journey: it's where clients first see VTS deliver the value they bought, and where retention truly begins." }
     ] },
