@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-18';
+const COMPANIES_VERIFIED_AT = '2026-12-19';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -89,10 +89,11 @@ const COMPANIES = [
     sub:"RXR",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Real-estate investment manager, NYC owner-developer or real-estate credit shop \u2014 acquisitions, asset management and development.",
     jobs:[
-      { title:"Vice President, Assistant Portfolio Manager", url:"https://job-boards.greenhouse.io/rxr/jobs/5462626008", level:"senior", added:"2026-12-09", posted:"2026-12-01", pay:{"min":190000,"max":200000,"interval":"year"}, paySource:"posted", years:7, summary:"The Vice President, Assistant Portfolio Manager plays a critical leadership role across RXR’s existing and new real estate private equity and debt funds." }
+      { title:"Analyst, Portfolio Manager", url:"https://job-boards.greenhouse.io/rxr/jobs/5515005008", level:"analyst", added:"2026-12-19", posted:"2026-12-18", pay:{"min":85000,"max":95000,"interval":"year"}, paySource:"posted", years:1, summary:"The Analyst will support the portfolio management of RXR’s existing and new real estate private equity and debt funds." },
+      { title:"AVP, Portfolio Manager", url:"https://job-boards.greenhouse.io/rxr/jobs/5514986008", level:"associate", added:"2026-12-19", posted:"2026-12-18", pay:{"min":160000,"max":170000,"interval":"year"}, paySource:"posted", years:5, summary:"The Assistant Vice President, Portfolio Management plays a critical leadership role across RXR’s existing and new real estate private equity and debt funds." }
     ] },
   { id:"situsamc", name:"Situs AMC", vertical:"lender",
     sub:"Situs AMC",
@@ -190,11 +191,12 @@ const COMPANIES = [
     sub:"Kroll Bond Rating Agency",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:2,
+    totalRoles:3,
     notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
     jobs:[
       { title:"CMBS New Issuance – Associate (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8977304002", level:"associate", added:"2026-12-09", posted:"2026-12-08", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS New Issuance - Associate (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview : Kroll Bond Rating Agency (KBRA)…" },
-      { title:"CMBS - Analyst / Senior Analyst (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8976456002", level:"senior", added:"2026-12-12", posted:"2026-12-11", pay:{"min":80000,"max":110000,"interval":"year"}, paySource:"posted", years:0, summary:"Position Title: CMBS - Analyst / Senior Analyst (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, New York, United States Summary/Overview : KBRA…" }
+      { title:"CMBS - Analyst / Senior Analyst (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8976456002", level:"senior", added:"2026-12-12", posted:"2026-12-11", pay:{"min":80000,"max":110000,"interval":"year"}, paySource:"posted", years:0, summary:"Position Title: CMBS - Analyst / Senior Analyst (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, New York, United States Summary/Overview : KBRA…" },
+      { title:"CMBS / CRE - Adjacent Credit Ratings Analyst (NY)", url:"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985516002", level:"analyst", added:"2026-12-19", posted:"2026-12-18", pay:{"min":100000,"max":125000,"interval":"year"}, paySource:"posted", summary:"Position Title: CMBS / CRE - Adjacent Credit Ratings Analyst (NY) Entity: Kroll Bond Rating Agency, LLC Employment Type: Full-time Location: New York, NY Summary/Overview: Kroll Bond Rating…" }
     ] },
   { id:"obligo", name:"Obligo", vertical:"proptech",
     sub:"Obligo",

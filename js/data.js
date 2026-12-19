@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-18';
+const COMPANIES_VERIFIED_AT = '2026-12-19';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -321,12 +321,11 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:95,
+    totalRoles:98,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
       { title:"Junior Data Analytics & Automation Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990286", level:"entry", added:"2026-12-09", posted:"2026-11-20" },
-      { title:"Procurement Associate", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119176", level:"entry", added:"2026-12-09", posted:"2026-11-28" },
       { title:"Administrative Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021876", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
       { title:"Administrative Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016959086", level:"mid", added:"2026-12-09", posted:"2026-11-19" },
       { title:"Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148506", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
@@ -418,7 +417,11 @@ const COMPANIES = [
       { title:"Procurement Analyst Level 2", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477296", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
       { title:"Records Analyst-Trainer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
       { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505086", level:"mid", added:"2026-12-18", posted:"2026-12-17" },
-      { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529406", level:"mid", added:"2026-12-18", posted:"2026-12-18" }
+      { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529406", level:"mid", added:"2026-12-18", posted:"2026-12-18" },
+      { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529856", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
+      { title:"Central Admin. Analyst Office of OFA for the Division of Fiscal Affairs/Central Administration", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550276", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
+      { title:"CHAP Adjustment Analyst for the City Housing Assistance Program - Office of OFA for the Division of Fiscal Affairs/Accounts Payable", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550326", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
+      { title:"Sustainability Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627", level:"mid", added:"2026-12-19", posted:"2026-12-18" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -687,7 +690,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC identity platform. Biometric verification at airports + healthcare; backend + data eng.",
     jobs:[
-      { title:"Threat Detection Analyst III", url:"https://job-boards.greenhouse.io/clear/jobs/8245151", level:"mid", added:"2026-10-01", posted:"2026-09-30", years:8 }
+      { title:"Program Analyst, PreCheck", url:"https://job-boards.greenhouse.io/clear/jobs/8498468", level:"mid", added:"2026-12-19", posted:"2026-12-18", years:1 }
     ] },
   { id:"squarespace", name:"Squarespace", vertical:"saas",
     sub:"Website builder + payments",
