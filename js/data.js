@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-19';
+const COMPANIES_VERIFIED_AT = '2026-12-20';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:25,
+    totalRoles:24,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -40,7 +40,6 @@ const COMPANIES = [
       { title:"Enforcement Analyst, Agentic Alignment", url:"https://job-boards.greenhouse.io/anthropic/jobs/5462893008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"GTM Strategy & Operations - Strategic Planning", url:"https://job-boards.greenhouse.io/anthropic/jobs/5481842008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":190000,"max":270000,"interval":"year"}, paySource:"posted" },
       { title:"GTM Strategy & Operations Business Partner", url:"https://job-boards.greenhouse.io/anthropic/jobs/5485591008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":270000,"max":310000,"interval":"year"}, paySource:"posted", years:10 },
-      { title:"GTM Strategy & Operations, Frontier", url:"https://job-boards.greenhouse.io/anthropic/jobs/5390952008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":190000,"max":270000,"interval":"year"}, paySource:"posted" },
       { title:"GTM Support & Automation Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5448733008", level:"mid", added:"2026-12-09", posted:"2026-12-08", pay:{"min":270000,"max":315000,"interval":"year"}, paySource:"posted" },
       { title:"Partnership Strategy & Operations, Reseller Partnerships", url:"https://job-boards.greenhouse.io/anthropic/jobs/5497274008", level:"mid", added:"2026-12-09", posted:"2026-12-01", pay:{"min":270000,"max":310000,"interval":"year"}, paySource:"posted" },
       { title:"Safeguards Enforcement Analyst, CBRNE Evaluations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5498583008", level:"mid", added:"2026-12-09", posted:"2026-12-03", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
@@ -321,7 +320,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:98,
+    totalRoles:99,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -385,15 +384,11 @@ const COMPANIES = [
       { title:"Personnel Analyst (Investigations)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016717101", level:"mid", added:"2026-12-09", posted:"2026-11-07", years:10 },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518141", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Procurement Assistant", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016787336", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
-      { title:"Procurement Coordinator", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241876", level:"mid", added:"2026-12-09", posted:"2026-12-04" },
       { title:"PROCUREMENT LIAISON", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751746", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
       { title:"Project Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301656", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Quality Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266941", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455946", level:"mid", added:"2026-12-09", posted:"2026-10-28" },
-      { title:"Revenue Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016930026", level:"mid", added:"2026-12-09", posted:"2026-11-18" },
       { title:"Special Advisor, Business Operations", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241841", level:"mid", added:"2026-12-09", posted:"2026-12-04", years:4 },
-      { title:"Systems Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016930006", level:"mid", added:"2026-12-09", posted:"2026-11-18" },
-      { title:"Timekeeping Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054676", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"WMO Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266726", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Analyst - Department of Social Services (DSS) / Department of Homeless Services (DHS)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333631", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Analyst - Health", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333646", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
@@ -421,7 +416,12 @@ const COMPANIES = [
       { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529856", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
       { title:"Central Admin. Analyst Office of OFA for the Division of Fiscal Affairs/Central Administration", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550276", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
       { title:"CHAP Adjustment Analyst for the City Housing Assistance Program - Office of OFA for the Division of Fiscal Affairs/Accounts Payable", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550326", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
-      { title:"Sustainability Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627", level:"mid", added:"2026-12-19", posted:"2026-12-18" }
+      { title:"Sustainability Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
+      { title:"Analyst - Property and Aggregate Revenue", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550461", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
+      { title:"Data Analyst - Data Analytics and Reporting", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
+      { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550416", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550626", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550526", level:"mid", added:"2026-12-20", posted:"2026-12-19" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
