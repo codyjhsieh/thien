@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-20';
+const COMPANIES_VERIFIED_AT = '2026-12-21';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -158,10 +158,11 @@ const COMPANIES = [
     sub:"Dotmatics",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Lab informatics, marking or industrial-distribution supplier \u2014 sample, label and order records.",
     jobs:[
-      { title:"Customer Support Associate | GraphPad", url:"https://www.dotmatics.com/jobs/apply?gh_jid=4694617005", level:"entry", added:"2026-12-09", posted:"2026-12-03", pay:{"min":25.88,"max":30,"interval":"hour"}, paySource:"posted", summary:"Our Why At Dotmatics At Dotmatics, a Siemens company, we believe science, data, and decision-making must be deeply intertwined for innovation to thrive." }
+      { title:"Customer Support Associate | GraphPad", url:"https://www.dotmatics.com/jobs/apply?gh_jid=4694617005", level:"entry", added:"2026-12-09", posted:"2026-12-03", pay:{"min":25.88,"max":30,"interval":"hour"}, paySource:"posted", summary:"Our Why At Dotmatics At Dotmatics, a Siemens company, we believe science, data, and decision-making must be deeply intertwined for innovation to thrive." },
+      { title:"Customer Support Associate | GraphPad Prism - Japanese Speaker - (12 month contract)", url:"https://www.dotmatics.com/jobs/apply?gh_jid=4713382005", level:"entry", added:"2026-12-21", posted:"2026-12-21", pay:{"min":25,"max":30,"interval":"hour"}, paySource:"posted", summary:"Our Why At Dotmatics At Dotmatics, a Siemens company, we believe science, data, and decision-making must be deeply intertwined for innovation to thrive." }
     ] },
   { id:"elsevier", name:"Elsevier", vertical:"media",
     sub:"Elsevier",
