@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-21';
+const COMPANIES_VERIFIED_AT = '2026-12-22';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -227,6 +227,16 @@ const COMPANIES = [
     notes:"Revenue-cycle, intake or clinical-documentation platform \u2014 coding, claims and records.",
     jobs:[
       { title:"Executive Assistant to CRO", url:"https://jobs.ashbyhq.com/ambiencehealthcare/7ce2d1be-dcf2-4058-8da7-dab9efe1417f", level:"entry", added:"2026-12-16", posted:"2026-12-15", pay:{"min":116000,"max":145000,"interval":"year"}, paySource:"posted", summary:"We're looking for an Executive Assistant to support our Chief Revenue Officer (CRO) and also go-to-market leadership. This role is the operational backbone of the GTM org." }
+    ] },
+  { id:"bazaarvoice", name:"Bazaarvoice", vertical:"hospitality",
+    sub:"Bazaarvoice",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:2,
+    notes:"Food service or restaurant technology \u2014 order, menu and vendor data.",
+    jobs:[
+      { title:"Bilingual English/Spanish Content Moderator", url:"https://jobs.lever.co/bazaarvoice/6f6bad0a-07c4-48e2-940a-60c4f2e5e7df", level:"entry", added:"2026-12-22", posted:"2025-05-27", pay:{"min":16,"max":18,"interval":"hour"}, paySource:"posted", summary:"About Bazaarvoice At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of…" },
+      { title:"Content Moderator, Bilingual English/German", url:"https://jobs.lever.co/bazaarvoice/47a44216-df94-4bdb-89d6-fca6a08a76bf", level:"entry", added:"2026-12-22", posted:"2022-03-14", pay:{"min":16,"max":18,"interval":"hour"}, paySource:"posted", summary:"About Bazaarvoice At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of…" }
     ] }
 ];
 

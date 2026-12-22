@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-21';
+const COMPANIES_VERIFIED_AT = '2026-12-22';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:24,
+    totalRoles:25,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -52,7 +52,8 @@ const COMPANIES = [
       { title:"Discovery Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5507727008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":140000,"max":180000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Workday Business Systems Analyst, PATT", url:"https://job-boards.greenhouse.io/anthropic/jobs/5509366008", level:"mid", added:"2026-12-15", posted:"2026-12-14" },
-      { title:"Corporate Finance & Strategy, Equity FP&A", url:"https://job-boards.greenhouse.io/anthropic/jobs/5512232008", level:"mid", added:"2026-12-17", posted:"2026-12-16" }
+      { title:"Corporate Finance & Strategy, Equity FP&A", url:"https://job-boards.greenhouse.io/anthropic/jobs/5512232008", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
+      { title:"Sanctions Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5515221008", level:"mid", added:"2026-12-22", posted:"2026-12-21", pay:{"min":170000,"max":240000,"interval":"year"}, paySource:"posted" }
     ] },
   { id:"rilla", name:"Rilla", vertical:"ai",
     sub:"AI for field-sales coaching",
@@ -203,10 +204,9 @@ const COMPANIES = [
     sub:"Legal AI for major firms",
     stage:"Series F+", raised:"$806M+", lead:"Andreessen Horowitz",
     badges:["a16z","Kleiner","Coatue","Sequoia","GIC"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"Legal AI for top law firms; $11B valuation (Mar 2026). FDE-style deploys, document workflows, reasoning eval.",
     jobs:[
-      { title:"Sr. People Systems Analyst, Advanced Comp", url:"https://jobs.ashbyhq.com/harvey/994d18db-236e-4516-a949-ab6af1df3499", level:"mid", added:"2026-12-09", posted:"2026-11-21", pay:{"min":136000,"max":187000,"interval":"year"}, paySource:"posted", years:5 },
       { title:"Deal Operations Analyst", url:"https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59", level:"mid", added:"2026-12-15", posted:"2026-12-15", pay:{"min":108300,"max":148950,"interval":"year"}, paySource:"posted", years:2 }
     ] },
   { id:"coreweave", name:"CoreWeave", vertical:"infra",
@@ -282,12 +282,13 @@ const COMPANIES = [
     sub:"Sports betting / gaming",
     stage:"Public", raised:"(Flutter subsidiary)", lead:"Flutter",
     badges:["Flutter","LSE"],
-    totalRoles:3,
+    totalRoles:4,
     notes:"NYC HQ. Leading US sportsbook, real-time betting infra.",
     jobs:[
       { title:"Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8258623", level:"mid", added:"2026-12-09", posted:"2026-10-30", years:2 },
       { title:"Product Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8325673", level:"mid", added:"2026-12-09", posted:"2026-11-05", years:2 },
-      { title:"Commercial Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8412171", level:"mid", added:"2026-12-11", posted:"2026-12-10", years:1 }
+      { title:"Commercial Analyst", url:"https://www.fanduel.careers/open-positions?gh_jid=8412171", level:"mid", added:"2026-12-11", posted:"2026-12-10", years:1 },
+      { title:"Commercial Analyst, Generosity Experimentation", url:"https://www.fanduel.careers/open-positions?gh_jid=8473780", level:"mid", added:"2026-12-22", posted:"2026-12-18", years:1 }
     ] },
   { id:"flexport", name:"Flexport", vertical:"saas",
     sub:"Freight + logistics tech",
@@ -356,7 +357,6 @@ const COMPANIES = [
       { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016392016", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021946", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
-      { title:"Business Analyst for the Division of HPDTech (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990566", level:"mid", added:"2026-12-09", posted:"2026-11-20" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119231", level:"mid", added:"2026-12-09", posted:"2026-11-28" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084086", level:"mid", added:"2026-12-09", posted:"2026-11-25" },
       { title:"Cell Site Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148316", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
@@ -421,7 +421,8 @@ const COMPANIES = [
       { title:"Data Analyst - Data Analytics and Reporting", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
       { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550416", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550626", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
-      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550526", level:"mid", added:"2026-12-20", posted:"2026-12-19" }
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550526", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
+      { title:"FLEET ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580156", level:"mid", added:"2026-12-22", posted:"2026-12-22" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -459,7 +460,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"SF HQ, NYC office. Analyst + product analytics roles across ads + monetization.",
     jobs:[
-      { title:"Sales Finance Analyst II", url:"https://www.pinterestcareers.com/jobs/?gh_jid=7507652", level:"mid", added:"2026-10-10", posted:"2026-10-09", pay:{"min":81921,"max":168660,"interval":"year"}, paySource:"posted", years:3 }
+      { title:"Sales Strategy & Operations Lead (tvScientific)", url:"https://www.pinterestcareers.com/jobs/?gh_jid=8130619", level:"mid", added:"2026-12-22", posted:"2026-12-18", pay:{"min":132298,"max":272377,"interval":"year"}, paySource:"posted", years:8 }
     ] },
   { id:"box", name:"Box", vertical:"saas",
     sub:"Cloud content (NYSE: BOX)",
@@ -621,10 +622,9 @@ const COMPANIES = [
     sub:"Business banking + spend mgmt",
     stage:"Series B", raised:"$200M", lead:"Dragoneer",
     badges:["Dragoneer","DFJ Growth"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"NYC fintech. Corporate cards + treasury; payments systems.",
     jobs:[
-      { title:"Financial Crime Analyst", url:"https://jobs.ashbyhq.com/rho/7a06d695-a489-4f9f-bed3-cbf647a7a6eb", level:"mid", added:"2026-09-19", posted:"2026-09-09", years:2 },
       { title:"Revenue Operations Associate", url:"https://jobs.ashbyhq.com/rho/81646f45-84c6-4b94-9ce1-303d67a3e232", level:"entry", added:"2026-12-09", posted:"2026-12-07", years:1 }
     ] },
   { id:"mastercard", name:"Mastercard", vertical:"fintech",
@@ -736,7 +736,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC HQ. Includes The Orchard, Alamo, Columbia. 3 NYC eng today (Data Privacy, Emerging Tech, Sr PM D2C).",
     jobs:[
-      { title:"Analyst, Marketing Financial Planning", url:"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8871782002", level:"mid", added:"2026-12-09", posted:"2026-12-04", pay:{"min":61000,"max":66000,"interval":"year"}, paySource:"posted" }
+      { title:"Analyst, Financial Planning & Analysis – Data and Reporting", url:"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8985518002", level:"mid", added:"2026-12-22", posted:"2026-12-15", pay:{"min":66300,"max":69000,"interval":"year"}, paySource:"posted", years:0 }
     ] },
   { id:"databricks", name:"Databricks", vertical:"devtools",
     sub:"Data + AI platform (private)",
@@ -856,8 +856,8 @@ const COMPANIES = [
     notes:"FDE-style 'solutions' work + applied research. Bar is extreme; emphasizes shipping + safety judgment.",
     jobs:[
       { title:"Risk Discovery Analyst, Agentic Risks", url:"https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015", level:"mid", added:"2026-12-09", posted:"2026-12-03", pay:{"min":198000,"max":320000,"interval":"year"}, paySource:"posted", years:3 },
-      { title:"GTM Strategy & Operations, Commercial", url:"https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9", level:"mid", added:"2026-12-10", posted:"2026-12-09", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 },
-      { title:"GTM Strategy & Operations, Technical Success (AAA)", url:"https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338", level:"mid", added:"2026-12-16", posted:"2026-12-15", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 }
+      { title:"GTM Strategy & Operations, Technical Success (AAA)", url:"https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338", level:"mid", added:"2026-12-16", posted:"2026-12-15", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 },
+      { title:"GTM Strategy & Operations, Commercial", url:"https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12", level:"mid", added:"2026-12-22", posted:"2026-12-21", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 }
     ] },
   { id:"peloton", name:"Peloton", vertical:"consumer",
     sub:"Connected fitness (NASDAQ)",
