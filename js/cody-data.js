@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-22';
+const COMPANIES_VERIFIED_AT = '2026-12-23';
 const COMPANIES = [
   { id:"camber", name:"Camber", vertical:"ai",
     sub:"AI medical billing + RCM",
@@ -43,7 +43,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"Education platform \u2014 course, roster and content administration.",
     jobs:[
-      { title:"Student Safety Specialist (Content Reviewer) \u2014 Part-Time / On-Call", url:"https://job-boards.greenhouse.io/lightspeedsystems/jobs/7792692003", level:"entry", added:"2026-09-08", posted:"2026-07-02", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"Lightspeed’s web filtering and safety monitoring solutions utilize Artificial Intelligence, machine learning, and client input to accurately categorize and analyze internet content and…" }
+      { title:"Student Safety Specialist (Content Reviewer) - Weekend Days, Part-Time", url:"https://job-boards.greenhouse.io/lightspeedsystems/jobs/8240856003", level:"entry", added:"2026-12-23", posted:"2026-12-22", pay:{"min":16,"max":24,"interval":"hour"}, paySource:"estimate", summary:"Lightspeed’s web filtering and safety monitoring solutions utilize Artificial Intelligence, machine learning, and client input to accurately categorize and analyze internet content and…" }
     ] },
   { id:"sanabenefits", name:"Sana Benefits", vertical:"staffing",
     sub:"Sana Benefits",
@@ -237,6 +237,15 @@ const COMPANIES = [
     jobs:[
       { title:"Bilingual English/Spanish Content Moderator", url:"https://jobs.lever.co/bazaarvoice/6f6bad0a-07c4-48e2-940a-60c4f2e5e7df", level:"entry", added:"2026-12-22", posted:"2025-05-27", pay:{"min":16,"max":18,"interval":"hour"}, paySource:"posted", summary:"About Bazaarvoice At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of…" },
       { title:"Content Moderator, Bilingual English/German", url:"https://jobs.lever.co/bazaarvoice/47a44216-df94-4bdb-89d6-fca6a08a76bf", level:"entry", added:"2026-12-22", posted:"2022-03-14", pay:{"min":16,"max":18,"interval":"hour"}, paySource:"posted", summary:"About Bazaarvoice At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of…" }
+    ] },
+  { id:"higherlogic", name:"Higher Logic", vertical:"media",
+    sub:"Higher Logic",
+    stage:"\u2014", raised:"\u2014", lead:"\u2014",
+    badges:[],
+    totalRoles:1,
+    notes:"Ticketing, audio or community platform \u2014 listing, catalogue and moderation work.",
+    jobs:[
+      { title:"Technical Support Specialist", url:"https://job-boards.greenhouse.io/higherlogic/jobs/8210964003", level:"entry", added:"2026-12-23", posted:"2026-12-22", pay:{"min":17,"max":25,"interval":"hour"}, paySource:"estimate", summary:"Higher Logic is an industry leader in cloud-based engagement platforms. Our data-driven approach gives organizations an expanded suite of engagement capabilities, including online…" }
     ] }
 ];
 
@@ -247,12 +256,12 @@ const COMPANY_DOMAINS = {
   cleargov:"cleargov.com", connectwise:"connectwise.com", deepgram:"deepgram.com",
   dotmatics:"dotmatics.com", elsevier:"elsevier.com", enginegroup:"engine.com",
   foodsmart:"foodsmart.com", greatminds:"greatminds.io", handshake:"joinhandshake.com",
-  hungryroot:"hungryroot.com", lightspeedsystems:"lightspeedsystems.com", medrio:"medrio.com",
-  meridianlink:"meridianlink.com", openloophealth:"openloophealth.com", osano:"osano.com",
-  oscar:"hioscar.com", ramp:"ramp.com", runway:"runwayml.com",
-  sanabenefits:"sanabenefits.com", sitecore:"sitecore.com", slate:"slate.com",
-  smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com", talkspace:"talkspace.com",
-  vanta:"vanta.com", wealthfront:"wealthfront.com",
+  higherlogic:"higherlogic.com", hungryroot:"hungryroot.com", lightspeedsystems:"lightspeedsystems.com",
+  medrio:"medrio.com", meridianlink:"meridianlink.com", openloophealth:"openloophealth.com",
+  osano:"osano.com", oscar:"hioscar.com", ramp:"ramp.com",
+  runway:"runwayml.com", sanabenefits:"sanabenefits.com", sitecore:"sitecore.com",
+  slate:"slate.com", smartsheet:"smartsheet.com", smiledigitalhealth:"smiledigitalhealth.com",
+  talkspace:"talkspace.com", vanta:"vanta.com", wealthfront:"wealthfront.com",
 };
 
 window.CODY_DATA = { COMPANIES, COMPANY_DOMAINS, COMPANIES_VERIFIED_AT };

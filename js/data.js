@@ -20,13 +20,13 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-22';
+const COMPANIES_VERIFIED_AT = '2026-12-23';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
     stage:"Series F", raised:"$18B+", lead:"Amazon",
     badges:["Amazon","Google","Spark"],
-    totalRoles:25,
+    totalRoles:29,
     notes:"Heavy values screen; expect ethical-dilemma and downside-risk questions. Applied-AI eng roles are FDE-flavored.",
     jobs:[
       { title:"Safeguards Enforcement Analyst, Access Controls & Identity", url:"https://job-boards.greenhouse.io/anthropic/jobs/5319626008", level:"mid", added:"2026-08-26", posted:"2026-08-21" },
@@ -53,7 +53,11 @@ const COMPANIES = [
       { title:"Safeguards Enforcement Analyst, Geo Operations", url:"https://job-boards.greenhouse.io/anthropic/jobs/5506867008", level:"mid", added:"2026-12-12", posted:"2026-12-11", pay:{"min":245000,"max":285000,"interval":"year"}, paySource:"posted" },
       { title:"Workday Business Systems Analyst, PATT", url:"https://job-boards.greenhouse.io/anthropic/jobs/5509366008", level:"mid", added:"2026-12-15", posted:"2026-12-14" },
       { title:"Corporate Finance & Strategy, Equity FP&A", url:"https://job-boards.greenhouse.io/anthropic/jobs/5512232008", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
-      { title:"Sanctions Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5515221008", level:"mid", added:"2026-12-22", posted:"2026-12-21", pay:{"min":170000,"max":240000,"interval":"year"}, paySource:"posted" }
+      { title:"Sanctions Operations Analyst", url:"https://job-boards.greenhouse.io/anthropic/jobs/5515221008", level:"mid", added:"2026-12-22", posted:"2026-12-21", pay:{"min":170000,"max":240000,"interval":"year"}, paySource:"posted" },
+      { title:"Safeguards Enforcement Analyst, Account Abuse", url:"https://job-boards.greenhouse.io/anthropic/jobs/5518026008", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Safeguards Enforcement Analyst, Child Safety", url:"https://job-boards.greenhouse.io/anthropic/jobs/5518018008", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Safeguards Enforcement Analyst, Cryptography", url:"https://job-boards.greenhouse.io/anthropic/jobs/5518008008", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Safeguards Enforcement Analyst, Health", url:"https://job-boards.greenhouse.io/anthropic/jobs/5518016008", level:"mid", added:"2026-12-23", posted:"2026-12-22" }
     ] },
   { id:"rilla", name:"Rilla", vertical:"ai",
     sub:"AI for field-sales coaching",
@@ -92,12 +96,11 @@ const COMPANIES = [
     sub:"Cloud monitoring (NASDAQ)",
     stage:"Public", raised:"$148M pre-IPO", lead:"Index",
     badges:["NASDAQ","Index","OpenView"],
-    totalRoles:4,
+    totalRoles:3,
     notes:"Public co. Time-series infra, alerting, observability depth.",
     jobs:[
       { title:"FP&A Analyst", url:"https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554", level:"mid", added:"2026-09-23", posted:"2026-09-22", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"FP&A Analyst GTM", url:"https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
-      { title:"FP&A Analyst, Cloud Finance", url:"https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"Legal Operations Analyst", url:"https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463", level:"mid", added:"2026-12-18", posted:"2026-12-17" }
     ] },
   { id:"oscar", name:"Oscar Health", vertical:"health",
@@ -321,7 +324,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:99,
+    totalRoles:98,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -341,7 +344,6 @@ const COMPANIES = [
       { title:"Analyst - FEMA Grants Closeout", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179981", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
       { title:"Analyst - Housing", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267191", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Analyst - INTERFUND AGREEMENTS", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149076", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
-      { title:"Analyst - Law, Elected Officials, Administration, and Finance (LEAF)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016330986", level:"mid", added:"2026-12-09", posted:"2026-10-22" },
       { title:"Analyst - Operations & Strategic Initiatives", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267181", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Analyst - Parks", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180131", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
       { title:"Analyst - Parks", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518151", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
@@ -356,7 +358,6 @@ const COMPANIES = [
       { title:"ASSISTANT COMMISSIONER FOR STRATEGIC PLANNING AND PROCUREMENT", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518396", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016392016", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
-      { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021946", level:"mid", added:"2026-12-09", posted:"2026-11-21" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119231", level:"mid", added:"2026-12-09", posted:"2026-11-28" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084086", level:"mid", added:"2026-12-09", posted:"2026-11-25" },
       { title:"Cell Site Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148316", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
@@ -366,7 +367,6 @@ const COMPANIES = [
       { title:"Data and Civic Innovation Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016787276", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
       { title:"Data Visualization Analyst Level II", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016862216", level:"mid", added:"2026-12-09", posted:"2026-11-14" },
       { title:"Digital Forensic Lab Analyst (DFL Analyst)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148396", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
-      { title:"Economic Crimes Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016517648", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"EMPLOYMENT PROGRAM PAYMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016898976", level:"mid", added:"2026-12-09", posted:"2026-11-17" },
       { title:"Financial Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016391966", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
       { title:"GIM Data Research Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119226", level:"mid", added:"2026-12-09", posted:"2026-11-28" },
@@ -380,7 +380,6 @@ const COMPANIES = [
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054566", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054556", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Payroll Funding Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016391996", level:"mid", added:"2026-12-09", posted:"2026-10-24" },
-      { title:"PEOPLE DATA & STRATEGY ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016296076", level:"mid", added:"2026-12-09", posted:"2026-10-21" },
       { title:"Personnel Analyst (Investigations)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016717101", level:"mid", added:"2026-12-09", posted:"2026-11-07", years:10 },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518141", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Procurement Assistant", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016787336", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
@@ -394,7 +393,6 @@ const COMPANIES = [
       { title:"Analyst - Health", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333646", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Analyst - Personnel Planning", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333636", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Analyst, Procurement Reform", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333151", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
-      { title:"BUREAU OF BRIDGES-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333246", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Quality Improvement Analyst, Bureau of Vital Statistics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333436", level:"mid", added:"2026-12-10", posted:"2026-12-09" },
       { title:"Budget Analyst for the Division of Budget & Program Operations (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389396", level:"mid", added:"2026-12-11", posted:"2026-12-11" },
       { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362346", level:"mid", added:"2026-12-11", posted:"2026-12-10" },
@@ -419,10 +417,14 @@ const COMPANIES = [
       { title:"Sustainability Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
       { title:"Analyst - Property and Aggregate Revenue", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550461", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
       { title:"Data Analyst - Data Analytics and Reporting", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
-      { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550416", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
-      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550626", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550526", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
-      { title:"FLEET ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580156", level:"mid", added:"2026-12-22", posted:"2026-12-22" }
+      { title:"FLEET ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580156", level:"mid", added:"2026-12-22", posted:"2026-12-22" },
+      { title:"Business Analyst for the Division of HPDTech (City HAP Program)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580326", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Business/Systems Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580656", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580476", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580446", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580566", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
+      { title:"Timekeeping Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580636", level:"mid", added:"2026-12-23", posted:"2026-12-22" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -566,10 +568,11 @@ const COMPANIES = [
     sub:"Customer engagement (NASDAQ)",
     stage:"Public", raised:"$175M pre-IPO", lead:"ICONIQ",
     badges:["NASDAQ","ICONIQ","Battery"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"Public co. Cross-channel CRM messaging at scale.",
     jobs:[
-      { title:"People Data Analyst", url:"https://job-boards.greenhouse.io/braze/jobs/8400152", level:"mid", added:"2026-12-09", posted:"2026-11-30", years:1 }
+      { title:"People Data Analyst", url:"https://job-boards.greenhouse.io/braze/jobs/8400152", level:"mid", added:"2026-12-09", posted:"2026-11-30", years:1 },
+      { title:"Legal Operations Analyst", url:"https://job-boards.greenhouse.io/braze/jobs/8509644", level:"mid", added:"2026-12-23", posted:"2026-12-22" }
     ] },
   { id:"gusto", name:"Gusto", vertical:"fintech",
     sub:"Payroll / HR for SMBs",
@@ -578,7 +581,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"Payroll engine + benefits. Compliance, money movement, multi-state tax.",
     jobs:[
-      { title:"Security Operations Analyst", url:"https://job-boards.greenhouse.io/gusto/jobs/8348189", level:"mid", added:"2026-12-09", posted:"2026-12-01", years:5 }
+      { title:"AI Quality and Evals Analyst", url:"https://job-boards.greenhouse.io/gusto/jobs/8244953", level:"mid", added:"2026-12-23", posted:"2026-12-22" }
     ] },
   { id:"seatgeek", name:"SeatGeek", vertical:"marketplace",
     sub:"Live-events ticketing",
@@ -667,11 +670,12 @@ const COMPANIES = [
     sub:"Alt asset manager (NYSE: BX)",
     stage:"Public", raised:"(NYSE: BX)", lead:"NYSE",
     badges:["NYSE"],
-    totalRoles:2,
+    totalRoles:3,
     notes:"NYC HQ.",
     jobs:[
       { title:"Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625", level:"entry", added:"2026-12-11", years:3 },
-      { title:"Event Planner, Analyst - Corporate Affairs", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823", level:"mid", added:"2026-12-17" }
+      { title:"Event Planner, Analyst - Corporate Affairs", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823", level:"mid", added:"2026-12-17" },
+      { title:"Blackstone Infrastructure Partners - Institutional Client Solutions (ICS) - Product Specialist - Analyst", url:"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1", level:"mid", added:"2026-12-23" }
     ] },
   { id:"drw", name:"DRW", vertical:"fintech",
     sub:"Principal trading firm",
@@ -806,11 +810,10 @@ const COMPANIES = [
     sub:"Identity decisioning for fintech",
     stage:"Series C", raised:"$207M", lead:"Lightspeed",
     badges:["Lightspeed","Avenir"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"KYC/AML infra. Identity graph, compliance UX.",
     jobs:[
-      { title:"Deal Desk Analyst", url:"https://www.alloy.com/about/jobs/detail?gh_jid=8912963002&gh_jid=8912963002", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
-      { title:"Technical Partner Operations Analyst", url:"https://www.alloy.com/about/jobs/detail?gh_jid=8939980002&gh_jid=8939980002", level:"mid", added:"2026-12-09", posted:"2026-11-13" }
+      { title:"Deal Desk Analyst", url:"https://www.alloy.com/about/jobs/detail?gh_jid=8912963002&gh_jid=8912963002", level:"mid", added:"2026-12-09", posted:"2026-11-11" }
     ] },
   { id:"attentive", name:"Attentive", vertical:"saas",
     sub:"SMS marketing platform",
