@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-24';
+const COMPANIES_VERIFIED_AT = '2026-12-25';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -324,7 +324,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:91,
+    totalRoles:93,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -417,7 +417,9 @@ const COMPANIES = [
       { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580446", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580566", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
       { title:"Timekeeping Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580636", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
-      { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619256", level:"mid", added:"2026-12-24", posted:"2026-12-24" }
+      { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619256", level:"mid", added:"2026-12-24", posted:"2026-12-24" },
+      { title:"Human Resources Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619426", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
+      { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619586", level:"mid", added:"2026-12-25", posted:"2026-12-24" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -437,7 +439,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"NYC HQ. Elite talent network with staff engineers.",
     jobs:[
-      { title:"Technical Business Analyst", url:"https://job-boards.greenhouse.io/turing/jobs/6114235004", level:"mid", added:"2026-08-26", posted:"2026-08-13" }
+      { title:"Product Owner, Client Data & Analytics", url:"https://job-boards.greenhouse.io/turing/jobs/6304770004", level:"mid", added:"2026-12-25", posted:"2026-12-22", years:6 }
     ] },
   { id:"capco", name:"Capco", vertical:"saas",
     sub:"Financial-services dev consultancy",
@@ -962,6 +964,15 @@ const COMPANIES = [
     notes:"Public co. Markets infra, latency, identity.",
     jobs:[
       { title:"Finance & Strategy Analyst", url:"https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660", level:"mid", added:"2026-12-17", posted:"2026-12-16" }
+    ] },
+  { id:"okta", name:"Okta", vertical:"saas",
+    sub:"Identity (NASDAQ: OKTA)",
+    stage:"Public", raised:"$229M pre-IPO", lead:"Andreessen Horowitz",
+    badges:["NASDAQ","a16z"],
+    totalRoles:1,
+    notes:"SF HQ, NYC hires.",
+    jobs:[
+      { title:"Sr. Analyst, Renewals Strategy & Operations", url:"https://www.okta.com/company/careers/job-listing/?gh_jid=8349638", level:"mid", added:"2026-12-25", posted:"2026-12-22", pay:{"min":117000,"max":160600,"interval":"year"}, paySource:"posted" }
     ] }
 ];
 

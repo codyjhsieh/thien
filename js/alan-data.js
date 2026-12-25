@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2026-12-24';
+const COMPANIES_VERIFIED_AT = '2026-12-25';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -99,11 +99,13 @@ const COMPANIES = [
     sub:"Situs AMC",
     stage:"\u2014", raised:"\u2014", lead:"\u2014",
     badges:[],
-    totalRoles:2,
+    totalRoles:4,
     notes:"Commercial real-estate credit, agency lending, CMBS or loan servicing \u2014 underwriting, originations and asset management.",
     jobs:[
       { title:"AVP, CRE Loan Administration", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/AVP--Loan-Administrator_JR01410", level:"associate", added:"2026-09-28", years:2, summary:"SitusAMC is where the best and most passionate people come to transform our client’s businesses and their own careers." },
-      { title:"Senior Analyst, (CRE) Credit Distribution & Loan Syndication", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Senior-Analyst_JR03195", level:"senior", added:"2026-09-28", years:2, summary:"The Commercial Real Estate (CRE) Credit Distribution & Loan Syndication team is seeking a Senior Analyst / Associate to support the origination, structuring, and distribution of CRE credit…" }
+      { title:"Senior Analyst, (CRE) Credit Distribution & Loan Syndication", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Senior-Analyst_JR03195", level:"senior", added:"2026-09-28", years:2, summary:"The Commercial Real Estate (CRE) Credit Distribution & Loan Syndication team is seeking a Senior Analyst / Associate to support the origination, structuring, and distribution of CRE credit…" },
+      { title:"Associate-CRE Transaction Management & Closing", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Associate-CRE-Transaction-Management---Closing_JR03421", level:"associate", added:"2026-12-25" },
+      { title:"Vice President, Transaction Manager, Securitized Products-ABS", url:"https://situsamc.wd1.myworkdayjobs.com/en-US/Situsamc/job/New-York-NY/Assistant-Vice-President--Securitized-Products-Asset-back-Financing_JR03328", level:"senior", added:"2026-12-25" }
     ] },
   { id:"stepstonegroup", name:"StepStone Group", vertical:"fintech",
     sub:"StepStone Group",
