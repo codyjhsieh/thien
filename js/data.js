@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-25';
+const COMPANIES_VERIFIED_AT = '2026-12-26';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -324,7 +324,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:93,
+    totalRoles:94,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -419,7 +419,8 @@ const COMPANIES = [
       { title:"Timekeeping Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580636", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619256", level:"mid", added:"2026-12-24", posted:"2026-12-24" },
       { title:"Human Resources Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619426", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
-      { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619586", level:"mid", added:"2026-12-25", posted:"2026-12-24" }
+      { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619586", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
+      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624126", level:"mid", added:"2026-12-26", posted:"2026-12-25" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
