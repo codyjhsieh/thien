@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-28';
+const COMPANIES_VERIFIED_AT = '2026-12-29';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -324,7 +324,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:94,
+    totalRoles:95,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -420,7 +420,8 @@ const COMPANIES = [
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619256", level:"mid", added:"2026-12-24", posted:"2026-12-24" },
       { title:"Human Resources Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619426", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
       { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619586", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
-      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624126", level:"mid", added:"2026-12-26", posted:"2026-12-25" }
+      { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624126", level:"mid", added:"2026-12-26", posted:"2026-12-25" },
+      { title:"Strategic Performance Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643656", level:"mid", added:"2026-12-29", posted:"2026-12-29" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -851,12 +852,11 @@ const COMPANIES = [
     sub:"GPT / ChatGPT / API",
     stage:"Late stage", raised:"$57B+", lead:"Microsoft",
     badges:["Microsoft","Thrive","Khosla"],
-    totalRoles:3,
+    totalRoles:2,
     notes:"FDE-style 'solutions' work + applied research. Bar is extreme; emphasizes shipping + safety judgment.",
     jobs:[
       { title:"Risk Discovery Analyst, Agentic Risks", url:"https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015", level:"mid", added:"2026-12-09", posted:"2026-12-03", pay:{"min":198000,"max":320000,"interval":"year"}, paySource:"posted", years:3 },
-      { title:"GTM Strategy & Operations, Technical Success (AAA)", url:"https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338", level:"mid", added:"2026-12-16", posted:"2026-12-15", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 },
-      { title:"GTM Strategy & Operations, Commercial", url:"https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12", level:"mid", added:"2026-12-22", posted:"2026-12-21", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 }
+      { title:"GTM Strategy & Operations, Technical Success (AAA)", url:"https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338", level:"mid", added:"2026-12-16", posted:"2026-12-15", pay:{"min":239000,"max":265000,"interval":"year"}, paySource:"posted", years:8 }
     ] },
   { id:"peloton", name:"Peloton", vertical:"consumer",
     sub:"Connected fitness (NASDAQ)",
