@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-29';
+const COMPANIES_VERIFIED_AT = '2026-12-30';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -101,7 +101,7 @@ const COMPANIES = [
     jobs:[
       { title:"FP&A Analyst", url:"https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554", level:"mid", added:"2026-09-23", posted:"2026-09-22", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
       { title:"FP&A Analyst GTM", url:"https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438", level:"mid", added:"2026-12-09", posted:"2026-11-05", pay:{"min":99000,"max":132000,"interval":"year"}, paySource:"posted", years:2 },
-      { title:"Legal Operations Analyst", url:"https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463", level:"mid", added:"2026-12-18", posted:"2026-12-17" }
+      { title:"Deal Desk Analyst", url:"https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893", level:"mid", added:"2026-12-30", posted:"2026-12-29", pay:{"min":69000,"max":91000,"interval":"year"}, paySource:"posted", years:2 }
     ] },
   { id:"oscar", name:"Oscar Health", vertical:"health",
     sub:"Tech-driven health insurance (NYSE)",
@@ -216,10 +216,11 @@ const COMPANIES = [
     sub:"Specialized GPU cloud (NASDAQ: CRWV)",
     stage:"Public", raised:"$1.5B IPO ($14B+ pre-IPO)", lead:"NASDAQ",
     badges:["NASDAQ","Coatue","NVIDIA","Blackstone"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"GPU cloud powering AI labs; IPO\\'d Mar 2025. Bare-metal infra + scheduling.",
     jobs:[
-      { title:"Strategic Finance Analyst", url:"https://coreweave.com/careers/job?4718134006&board=coreweave&gh_jid=4718134006", level:"mid", added:"2026-10-02", posted:"2026-10-01", years:2 }
+      { title:"Strategic Finance Analyst", url:"https://coreweave.com/careers/job?4718134006&board=coreweave&gh_jid=4718134006", level:"mid", added:"2026-10-02", posted:"2026-10-01", years:2 },
+      { title:"Procurement Coordinator", url:"https://coreweave.com/careers/job?4739044006&board=coreweave&gh_jid=4739044006", level:"mid", added:"2026-12-30", posted:"2026-12-29" }
     ] },
   { id:"blackrock", name:"BlackRock", vertical:"fintech",
     sub:"World's largest asset manager (NYSE: BLK)",
@@ -266,11 +267,10 @@ const COMPANIES = [
     sub:"Retirement / 401k infra",
     stage:"Series D", raised:"$227M", lead:"Wellington",
     badges:["Wellington","Fin Capital"],
-    totalRoles:2,
+    totalRoles:1,
     notes:"NYC HQ. White-label recordkeeping API.",
     jobs:[
-      { title:"Junior Analyst, Sales Operations", url:"https://job-boards.greenhouse.io/vestwell/jobs/8217064003", level:"entry", added:"2026-12-09", posted:"2026-12-01", years:0 },
-      { title:"Associate, Go-to-Market Sales Strategy & Analytics", url:"https://job-boards.greenhouse.io/vestwell/jobs/7992906003", level:"entry", added:"2026-12-10", posted:"2026-12-09", years:2 }
+      { title:"Junior Analyst, Sales Operations", url:"https://job-boards.greenhouse.io/vestwell/jobs/8217064003", level:"entry", added:"2026-12-09", posted:"2026-12-01", years:0 }
     ] },
   { id:"sisense", name:"Sisense", vertical:"saas",
     sub:"Embedded analytics + BI",
@@ -324,7 +324,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:95,
+    totalRoles:86,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"JR. ASSET MANAGEMENT ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016543066", level:"entry", added:"2026-12-09", posted:"2026-10-31" },
@@ -346,7 +346,6 @@ const COMPANIES = [
       { title:"Analyst - INTERFUND AGREEMENTS", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149076", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
       { title:"Analyst - Operations & Strategic Initiatives", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267181", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Analyst - Parks", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180131", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
-      { title:"Analyst - Parks", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518151", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Analyst - Police", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180001", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
       { title:"Analyst - Project Development and Management", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267201", level:"mid", added:"2026-12-09", posted:"2026-12-05" },
       { title:"Analyst - Technology Budget & Management", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149066", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
@@ -355,7 +354,6 @@ const COMPANIES = [
       { title:"Analyst, Procurement Operations", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017053976", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Analyst, Procurement Operations", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016786856", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
       { title:"Analyst, Service Desk Operations", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179957", level:"mid", added:"2026-12-09", posted:"2026-12-02" },
-      { title:"ASSISTANT COMMISSIONER FOR STRATEGIC PLANNING AND PROCUREMENT", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518396", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Business Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119231", level:"mid", added:"2026-12-09", posted:"2026-11-28" },
       { title:"Capital Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084086", level:"mid", added:"2026-12-09", posted:"2026-11-25" },
@@ -373,12 +371,10 @@ const COMPANIES = [
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332111", level:"mid", added:"2026-12-09", posted:"2026-12-09" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148986", level:"mid", added:"2026-12-09", posted:"2026-12-01", years:4 },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148931", level:"mid", added:"2026-12-09", posted:"2026-12-01" },
-      { title:"Investigator Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016489096", level:"mid", added:"2026-12-09", posted:"2026-10-29" },
       { title:"LOGISTICS SPECIALIST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241651", level:"mid", added:"2026-12-09", posted:"2026-12-04" },
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054566", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Payment Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054556", level:"mid", added:"2026-12-09", posted:"2026-11-24" },
       { title:"Personnel Analyst (Investigations)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016717101", level:"mid", added:"2026-12-09", posted:"2026-11-07", years:10 },
-      { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016518141", level:"mid", added:"2026-12-09", posted:"2026-10-30" },
       { title:"Procurement Assistant", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016787336", level:"mid", added:"2026-12-09", posted:"2026-11-11" },
       { title:"PROCUREMENT LIAISON", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016751746", level:"mid", added:"2026-12-09", posted:"2026-11-10" },
       { title:"Project Management Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301656", level:"mid", added:"2026-12-09", posted:"2026-12-08" },
@@ -397,15 +393,11 @@ const COMPANIES = [
       { title:"Appian Dev-Reporting & Analytics", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413136", level:"mid", added:"2026-12-12", posted:"2026-12-12" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896", level:"mid", added:"2026-12-12", posted:"2026-12-11" },
       { title:"Analyst - Administration for Children’s Services (ACS)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413676", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
-      { title:"BOB-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413316", level:"mid", added:"2026-12-13", posted:"2026-12-12" },
       { title:"Procurement Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504161", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
       { title:"Procurement Analyst Level 2", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477296", level:"mid", added:"2026-12-17", posted:"2026-12-16" },
       { title:"Records Analyst-Trainer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271", level:"mid", added:"2026-12-17", posted:"2026-12-17" },
       { title:"DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505086", level:"mid", added:"2026-12-18", posted:"2026-12-17" },
-      { title:"Procurement Officer", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529406", level:"mid", added:"2026-12-18", posted:"2026-12-18" },
       { title:"Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529856", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
-      { title:"Central Admin. Analyst Office of OFA for the Division of Fiscal Affairs/Central Administration", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550276", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
-      { title:"CHAP Adjustment Analyst for the City Housing Assistance Program - Office of OFA for the Division of Fiscal Affairs/Accounts Payable", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550326", level:"mid", added:"2026-12-19", posted:"2026-12-19" },
       { title:"Sustainability Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627", level:"mid", added:"2026-12-19", posted:"2026-12-18" },
       { title:"Analyst - Property and Aggregate Revenue", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550461", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
       { title:"Data Analyst - Data Analytics and Reporting", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521", level:"mid", added:"2026-12-20", posted:"2026-12-19" },
@@ -417,7 +409,6 @@ const COMPANIES = [
       { title:"HR Process Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580446", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
       { title:"Investigative Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580566", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
       { title:"Timekeeping Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580636", level:"mid", added:"2026-12-23", posted:"2026-12-22" },
-      { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619256", level:"mid", added:"2026-12-24", posted:"2026-12-24" },
       { title:"Human Resources Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619426", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
       { title:"PS Budget Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619586", level:"mid", added:"2026-12-25", posted:"2026-12-24" },
       { title:"Bureau of Bridges-PAR Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624126", level:"mid", added:"2026-12-26", posted:"2026-12-25" },
