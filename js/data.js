@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2026-12-31';
+const COMPANIES_VERIFIED_AT = '2027-01-01';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -321,7 +321,7 @@ const COMPANIES = [
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:85,
+    totalRoles:88,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"Junior Data Analytics & Automation Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990286", level:"entry", added:"2026-12-09", posted:"2026-11-20" },
@@ -408,7 +408,10 @@ const COMPANIES = [
       { title:"Strategic Performance Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643656", level:"mid", added:"2026-12-29", posted:"2026-12-29" },
       { title:"BOB-Grant Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675186", level:"mid", added:"2026-12-31", posted:"2026-12-31" },
       { title:"DATA RESEARCH ANALYST", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662106", level:"mid", added:"2026-12-31", posted:"2026-12-30" },
-      { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017674971", level:"mid", added:"2026-12-31", posted:"2026-12-31" }
+      { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017674971", level:"mid", added:"2026-12-31", posted:"2026-12-31" },
+      { title:"Claiming and Revenue Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675276", level:"mid", added:"2027-01-01", posted:"2026-12-31" },
+      { title:"Cryptocurrency Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675161", level:"mid", added:"2027-01-01", posted:"2026-12-31" },
+      { title:"Recruitment & Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675356", level:"mid", added:"2027-01-01", posted:"2026-12-31" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
