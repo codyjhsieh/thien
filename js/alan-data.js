@@ -16,7 +16,7 @@
  *           totalRoles, notes, jobs[{ title, url, level, posted, added }] }
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  */
-const COMPANIES_VERIFIED_AT = '2027-01-01';
+const COMPANIES_VERIFIED_AT = '2027-01-02';
 const COMPANIES = [
   { id:"altusgroup", name:"Altus Group", vertical:"brokerage",
     sub:"Altus Group",
@@ -71,9 +71,9 @@ const COMPANIES = [
     totalRoles:3,
     notes:"Rental, payments or e-commerce-funnel platform \u2014 application, deposit and order records.",
     jobs:[
-      { title:"Associate Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4", level:"associate", added:"2026-12-09", posted:"2026-09-28", summary:"EliseAI is rapidly expanding into new product lines serving large, sophisticated customers. As an Associate Product Manager, you will partner closely with Product and Engineering to…" },
-      { title:"Founding Senior Product Manager | Healthcare", url:"https://jobs.ashbyhq.com/EliseAI/20a34eb4-d3bd-4a29-90db-782bccd25ea5", level:"senior", added:"2026-12-09", posted:"2026-11-24", years:2, summary:"We’re looking for a Founding Senior Product Manager to lead zero-to-one product development within our healthcare team." },
-      { title:"Senior Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/ee6ccccf-5e68-4179-b20a-dcd800e50bc8", level:"senior", added:"2026-12-09", posted:"2026-11-09", years:4, summary:"Housing is one of the most operationally complex industries in the world. Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments…" }
+      { title:"Associate Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c", level:"associate", added:"2027-01-02", posted:"2027-01-02", summary:"EliseAI is rapidly expanding into new product lines serving large, sophisticated customers. As an Associate Product Manager, you will partner closely with Product and Engineering to…" },
+      { title:"Founding Senior Product Manager | Healthcare", url:"https://jobs.ashbyhq.com/EliseAI/7aef2fab-63a6-4029-adad-c3418da06f08", level:"senior", added:"2027-01-02", posted:"2027-01-01", years:2, summary:"We’re looking for a Founding Senior Product Manager to lead zero-to-one product development within our healthcare team." },
+      { title:"Senior Product Manager | Housing", url:"https://jobs.ashbyhq.com/EliseAI/2684d640-f53e-4bba-b114-cbf64a21874a", level:"senior", added:"2027-01-02", posted:"2027-01-02", years:4, summary:"Housing is one of the most operationally complex industries in the world. Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments…" }
     ] },
   { id:"mercury", name:"Mercury", vertical:"fintech",
     sub:"Banking for startups",

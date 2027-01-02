@@ -20,7 +20,7 @@
  *  - totalRoles == jobs.length (full set; the card slices to 3 for preview).
  *  - jobs are sorted: founding > senior > mid.
  */
-const COMPANIES_VERIFIED_AT = '2027-01-01';
+const COMPANIES_VERIFIED_AT = '2027-01-02';
 const COMPANIES = [
   { id:"anthropic", name:"Anthropic", vertical:"ai",
     sub:"Claude \u2014 AI safety lab",
@@ -312,16 +312,17 @@ const COMPANIES = [
     sub:"Luxury fitness / hospitality",
     stage:"PE-backed", raised:"$1B+", lead:"L Catterton",
     badges:["L Catterton","Related Cos"],
-    totalRoles:1,
+    totalRoles:2,
     notes:"HQ Hudson Yards NYC. Sr Data Engineer + site-testing eng roles.",
     jobs:[
-      { title:"Analyst, Business Intelligence (Contract)", url:"https://jobs.smartrecruiters.com/Equinox/744000162396829", level:"mid", added:"2026-12-09", posted:"2026-11-18", years:1 }
+      { title:"Analyst, Business Intelligence (Contract)", url:"https://jobs.smartrecruiters.com/Equinox/744000162396829", level:"mid", added:"2026-12-09", posted:"2026-11-18", years:1 },
+      { title:"Product Analyst", url:"https://jobs.smartrecruiters.com/Equinox/744000169660899", level:"mid", added:"2027-01-02", posted:"2027-01-02", years:3 }
     ] },
   { id:"nyc-gov", name:"City of New York", vertical:"saas",
     sub:"Public sector (dept of tech)",
     stage:"Public sector", raised:"$110B budget", lead:"\u2014",
     badges:["Public sector"],
-    totalRoles:88,
+    totalRoles:89,
     notes:"NYC gov. Sr SWE GeoSupport, .NET, City Environmental Quality Review roles.",
     jobs:[
       { title:"Junior Data Analytics & Automation Specialist", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990286", level:"entry", added:"2026-12-09", posted:"2026-11-20" },
@@ -411,7 +412,8 @@ const COMPANIES = [
       { title:"Recruitment and Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017674971", level:"mid", added:"2026-12-31", posted:"2026-12-31" },
       { title:"Claiming and Revenue Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675276", level:"mid", added:"2027-01-01", posted:"2026-12-31" },
       { title:"Cryptocurrency Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675161", level:"mid", added:"2027-01-01", posted:"2026-12-31" },
-      { title:"Recruitment & Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675356", level:"mid", added:"2027-01-01", posted:"2026-12-31" }
+      { title:"Recruitment & Retention Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675356", level:"mid", added:"2027-01-01", posted:"2026-12-31" },
+      { title:"Exemptions Data Analyst", url:"https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682976", level:"mid", added:"2027-01-02", posted:"2027-01-01" }
     ] },
   { id:"palantir", name:"Palantir", vertical:"saas",
     sub:"Elite FDE consultancy (NYSE: PLTR)",
@@ -864,7 +866,7 @@ const COMPANIES = [
     totalRoles:1,
     notes:"151 W 42nd St Manhattan. SWE applied AI + data infra roles.",
     jobs:[
-      { title:"Energy Analyst", url:"https://jobs.smartrecruiters.com/Socotec/744000157836760", level:"mid", added:"2026-12-09", posted:"2026-10-26", years:0 }
+      { title:"Energy Analyst", url:"https://jobs.smartrecruiters.com/Socotec/744000169632279", level:"mid", added:"2027-01-02", posted:"2027-01-01", years:0 }
     ] },
   { id:"soundcloud", name:"SoundCloud", vertical:"media",
     sub:"Audio streaming + creator platform",
